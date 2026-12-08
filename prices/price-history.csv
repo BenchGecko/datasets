@@ -38669,3 +38669,10 @@ date,model,input_usd_per_m,output_usd_per_m,cache_read_usd_per_m
 2026-12-07,reka-edge,0.1,0.1,
 2026-12-07,gpt-audio-mini,0.6,2.4,
 2026-12-07,claude-sonnet-5-5,2,10,0.1
+2026-12-08,mimo-v2-6-flash-mopd,0.5,1,0.05
+2026-12-08,gemma-4-26b-a4b-it,0.04455,0.16335,0.0125
+2026-12-08,gemma-3-4b-it,0.04,0.05,0.02
+2026-12-08,nemotron-3-ultra-550b-a55b,0.25,2,0.1
+2026-12-08,qwen3-6-27b,0.25,2.43,0.025
+2026-12-08,glm-5-3-flash,0.0399,0.0784,0.03
+2026-12-08,glm-5-1-tee,0.85,2.75,0.085
