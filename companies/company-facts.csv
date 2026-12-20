@@ -3,10 +3,12 @@ company,metric,value,as_of,source,source_url,method,current
 01-ai,total_raised_usd,300000000,2026-04-12,,,legacy_import,true
 01-ai,valuation_usd,1000000000,2023-11-01,,,legacy_import,true
 ai21-labs,arr_usd,57800000,2024-01-01,,,legacy_import,true
-ai21-labs,employees,227,2026-02-28,,,legacy_import,true
+ai21-labs,employees,227,2026-02-28,,,legacy_import,false
+ai21-labs,employees,70,2026-05-19,calcalistech.com,https://www.calcalistech.com/ctechnews/article/by34n00tjfl,manual,true
 ai21-labs,total_raised_usd,636000000,2026-04-12,,,legacy_import,true
-ai21-labs,valuation_usd,4000000000,2025-05-01,,,legacy_import,true
-alibaba-qwen,employees,200000,2025-12-01,,,legacy_import,true
+ai21-labs,valuation_usd,4000000000,2025-05-01,,,legacy_import,false
+alibaba-qwen,employees,200000,2025-12-01,,,legacy_import,false
+alibaba-qwen,employees,131462,2026-03-31,sec.gov,https://www.sec.gov/Archives/edgar/data/1577552/000119312526231755/baba-20260331.htm,manual,true
 alibaba-qwen,market_cap_usd,202572530566,2026-12-11,"SEC common shares outstanding (2026-03-31, 8 per ADS) × BABA close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1577552,market_price,false
 alibaba-qwen,market_cap_usd,198229368078,2026-12-14,"SEC common shares outstanding (2026-03-31, 8 per ADS) × BABA close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1577552,market_price,false
 alibaba-qwen,market_cap_usd,192539128456,2026-12-15,"SEC common shares outstanding (2026-03-31, 8 per ADS) × BABA close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1577552,market_price,false
@@ -17,7 +19,8 @@ alibaba-qwen,parent_market_cap_usd,293000000000,2026-04-12,,,legacy_import,false
 alibaba-qwen,revenue_fy_usd,148401000000,2026-03-31,SEC EDGAR annual filing,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1577552&type=10-K,sec_edgar,true
 amazon-aws,capex_usd,200000000000,2025-12-31,,,legacy_import,false
 amazon-aws,capex_usd,215192000000,2026-09-30,SEC 10-Q XBRL · PaymentsToAcquireProductiveAssets · 4 quarters 2025-10-01 to 2026-09-30,https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm,sec_edgar,true
-amazon-aws,employees,1550000,2025-12-01,,,legacy_import,true
+amazon-aws,employees,1550000,2025-12-01,,,legacy_import,false
+amazon-aws,employees,1576000,2025-12-31,sec.gov,https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm,manual,true
 amazon-aws,market_cap_usd,2712973589629,2026-10-02,SEC shares outstanding (2026-07-22) × AMZN close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724,market_price,false
 amazon-aws,market_cap_usd,2803578623634,2026-10-07,SEC shares outstanding (2026-07-22) × AMZN close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724,market_price,false
 amazon-aws,market_cap_usd,2740586552374,2026-10-14,SEC shares outstanding (2026-07-22) × AMZN close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724,market_price,false
@@ -63,10 +66,11 @@ amazon-aws,market_cap_usd,2805252470726,2026-12-17,SEC shares outstanding (2026-
 amazon-aws,market_cap_usd,2858777505340,2026-12-18,SEC shares outstanding (2026-10-21) × AMZN close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724,market_price,true
 amazon-aws,parent_market_cap_usd,2260000000000,2026-04-12,,,legacy_import,false
 amazon-aws,revenue_fy_usd,716924000000,2025-12-31,SEC EDGAR annual filing,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724&type=10-K,sec_edgar,true
-amd,arr_usd,28000000000,2025-12-01,,,legacy_import,true
+amd,arr_usd,28000000000,2025-12-01,,,legacy_import,false
 amd,capex_usd,5000000000,2025-12-31,,,legacy_import,false
 amd,capex_usd,2067000000,2026-09-26,SEC 10-Q XBRL · PaymentsToAcquirePropertyPlantAndEquipment · 4 quarters 2025-09-28 to 2026-09-26,https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/0000002488-26-000191-index.htm,sec_edgar,true
-amd,employees,26000,2025-12-01,,,legacy_import,true
+amd,employees,26000,2025-12-01,,,legacy_import,false
+amd,employees,31000,2025-12-27,sec.gov,https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm,manual,true
 amd,market_cap_usd,1034842253874,2026-10-02,SEC shares outstanding (2026-07-29) × AMD close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2488,market_price,false
 amd,market_cap_usd,1054350330626,2026-10-07,SEC shares outstanding (2026-07-29) × AMD close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2488,market_price,false
 amd,market_cap_usd,931849403474,2026-10-14,SEC shares outstanding (2026-07-29) × AMD close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2488,market_price,false
@@ -112,24 +116,33 @@ amd,market_cap_usd,831819451962,2026-12-17,SEC shares outstanding (2026-10-28) �
 amd,market_cap_usd,841102345803,2026-12-18,SEC shares outstanding (2026-10-28) × AMD close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2488,market_price,true
 amd,parent_market_cap_usd,200000000000,2026-04-12,,,legacy_import,false
 amd,revenue_fy_usd,34639000000,2025-12-27,SEC EDGAR annual filing,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2488&type=10-K,sec_edgar,true
-amd,total_raised_usd,0,2026-04-12,,,legacy_import,true
-anthropic,arr_usd,14000000000,2026-02-01,,,legacy_import,true
-anthropic,employees,4585,2026-02-28,,,legacy_import,true
-anthropic,total_raised_usd,64000000000,2026-04-12,,,legacy_import,true
+amd,total_raised_usd,0,2026-04-12,,,legacy_import,false
+anthropic,arr_usd,14000000000,2026-02-01,,,legacy_import,false
+anthropic,arr_usd,81000000000,2026-10-31,sec.gov,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,manual,true
+anthropic,employees,4585,2026-02-28,,,legacy_import,false
+anthropic,employees,5300,2026-09-30,sec.gov,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,manual,true
+anthropic,market_cap_usd,2049969927739,2026-12-18,"SEC shares outstanding after the IPO, final prospectus (2026-11-19) × ANT close",https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,market_price,true
+anthropic,revenue_fy_usd,4585000000,2025-12-31,sec.gov,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,manual,true
+anthropic,total_raised_usd,64000000000,2026-04-12,,,legacy_import,false
+anthropic,total_raised_usd,141100000000,2026-09-30,sec.gov,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,manual,true
 anthropic,valuation_usd,380000000000,2026-02-01,,,legacy_import,false
 anthropic,valuation_usd,965000000000,2026-05-28,nbcnews.com,https://www.nbcnews.com/tech/tech-news/anthropic-secures-965-billion-valuation-after-raising-65-billion-rcna347390,research_bot,false
-anthropic,valuation_usd,1400000000000,2026-11-10,nytimes.com,https://www.nytimes.com/2026/11/10/technology/anthropic-ipo-valuation-share-price.html,research_bot,true
+anthropic,valuation_usd,1400000000000,2026-11-10,nytimes.com,https://www.nytimes.com/2026/11/10/technology/anthropic-ipo-valuation-share-price.html,research_bot,false
 anyscale,arr_usd,100000000,2026-01-01,,,legacy_import,true
-anyscale,employees,200,2025-12-01,,,legacy_import,true
+anyscale,employees,200,2025-12-01,,,legacy_import,false
+anyscale,employees,200,2026-07-30,techcrunch.com,https://techcrunch.com/2026/07/30/nscale-buys-anyscale-as-it-seeks-to-own-more-of-the-ai-compute-stack/,manual,true
 anyscale,total_raised_usd,281000000,2026-04-12,,,legacy_import,false
 anyscale,total_raised_usd,259600000,2026-08-18,cbinsights.com,https://www.cbinsights.com/company/anyscale,research_bot,true
-anyscale,valuation_usd,1000000000,2021-12-01,,,legacy_import,true
+anyscale,valuation_usd,1000000000,2021-12-01,,,legacy_import,false
 anysphere,arr_usd,1000000000,2025-11-01,,,legacy_import,true
 anysphere,employees,300,2025-12-01,,,legacy_import,true
+anysphere,parent_market_cap_usd,2091483811186,2026-12-18,"SEC shares outstanding, 10-Q cover page (2026-10-15) × SPCX close",https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,market_price,true
 anysphere,total_raised_usd,3500000000,2026-04-12,,,legacy_import,true
-anysphere,valuation_usd,29300000000,2025-11-01,,,legacy_import,true
+anysphere,valuation_usd,29300000000,2025-11-01,,,legacy_import,false
+anysphere,valuation_usd,60000000000,2026-08-14,sec.gov,https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm,manual,true
 applied-digital,capex_usd,4690549000,2026-08-31,SEC 10-Q XBRL · PaymentsToAcquireProductiveAssets · 4 quarters 2025-09-01 to 2026-08-31,https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/0001144879-26-000059-index.htm,sec_edgar,true
-applied-digital,employees,400,2026-01-01,,,legacy_import,true
+applied-digital,employees,400,2026-01-01,,,legacy_import,false
+applied-digital,employees,256,2026-05-31,sec.gov,https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm,manual,true
 applied-digital,market_cap_usd,7397486063,2026-10-02,SEC shares outstanding (2026-07-28) × APLD close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1144879,market_price,false
 applied-digital,market_cap_usd,7199837803,2026-10-07,SEC shares outstanding (2026-10-06) × APLD close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1144879,market_price,false
 applied-digital,market_cap_usd,6146018621,2026-10-14,SEC shares outstanding (2026-10-06) × APLD close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1144879,market_price,false
@@ -175,9 +188,10 @@ applied-digital,market_cap_usd,3501643081,2026-12-17,SEC shares outstanding (202
 applied-digital,market_cap_usd,3710290208,2026-12-18,SEC shares outstanding (2026-10-06) × APLD close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1144879,market_price,true
 applied-digital,revenue_fy_usd,611311000,2026-05-31,SEC EDGAR annual filing,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1144879&type=10-K,sec_edgar,true
 applied-digital,valuation_usd,2800000000,2026-04-01,,,legacy_import,false
-asml,arr_usd,30000000000,2025-12-01,,,legacy_import,true
+asml,arr_usd,30000000000,2025-12-01,,,legacy_import,false
 asml,capex_usd,3000000000,2025-12-31,,,legacy_import,true
-asml,employees,43000,2025-12-01,,,legacy_import,true
+asml,employees,43000,2025-12-01,,,legacy_import,false
+asml,employees,44175,2025-12-31,sec.gov,https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm,manual,true
 asml,market_cap_usd,506095790088,2026-12-11,"SEC common shares outstanding (2025-12-31, 1 per New York Registry share) × ASML close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=937966,market_price,false
 asml,market_cap_usd,490085540284,2026-12-14,"SEC common shares outstanding (2025-12-31, 1 per New York Registry share) × ASML close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=937966,market_price,false
 asml,market_cap_usd,490247415703,2026-12-15,"SEC common shares outstanding (2025-12-31, 1 per New York Registry share) × ASML close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=937966,market_price,false
@@ -185,18 +199,21 @@ asml,market_cap_usd,512397368911,2026-12-16,"SEC common shares outstanding (2025
 asml,market_cap_usd,538120143873,2026-12-17,"SEC common shares outstanding (2025-12-31, 1 per New York Registry share) × ASML close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=937966,market_price,false
 asml,market_cap_usd,552854661206,2026-12-18,"SEC common shares outstanding (2025-12-31, 1 per New York Registry share) × ASML close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=937966,market_price,true
 asml,parent_market_cap_usd,380000000000,2026-04-12,,,legacy_import,false
-asml,total_raised_usd,0,2026-04-12,,,legacy_import,true
-baidu,employees,28000,2025-12-01,,,legacy_import,true
+asml,total_raised_usd,0,2026-04-12,,,legacy_import,false
+baidu,employees,28000,2025-12-01,,,legacy_import,false
+baidu,employees,33500,2025-12-31,sec.gov,https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm,manual,true
 baidu,parent_market_cap_usd,45000000000,2026-04-12,,,legacy_import,true
 baidu,revenue_fy_usd,18458000000,2025-12-31,SEC EDGAR annual filing,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1329099&type=10-K,sec_edgar,true
 baseten,employees,150,2026-01-01,,,legacy_import,true
-baseten,total_raised_usd,600000000,2026-04-12,,,legacy_import,true
+baseten,total_raised_usd,600000000,2026-04-12,,,legacy_import,false
 baseten,valuation_usd,5000000000,2026-01-01,,,legacy_import,false
-baseten,valuation_usd,13000000000,2026-06-22,baseten.co,https://www.baseten.co/blog/announcing-our-series-f/,research_bot,true
-broadcom,arr_usd,56000000000,2025-12-01,,,legacy_import,true
+baseten,valuation_usd,13000000000,2026-06-22,baseten.co,https://www.baseten.co/blog/announcing-our-series-f/,research_bot,false
+baseten,valuation_usd,30000000000,2026-12-03,baseten.co,https://www.baseten.co/blog/announcing-our-series-g/,manual,true
+broadcom,arr_usd,56000000000,2025-12-01,,,legacy_import,false
 broadcom,capex_usd,8000000000,2025-12-31,,,legacy_import,false
 broadcom,capex_usd,1958000000,2026-11-01,SEC 10-K XBRL · PaymentsToAcquirePropertyPlantAndEquipment · 4 quarters 2025-11-03 to 2026-11-01,https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm,sec_edgar,true
-broadcom,employees,37000,2025-12-01,,,legacy_import,true
+broadcom,employees,37000,2025-12-01,,,legacy_import,false
+broadcom,employees,31000,2026-11-01,sec.gov,https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm,manual,true
 broadcom,market_cap_usd,1695306910256,2026-10-02,SEC shares outstanding (2026-08-28) × AVGO close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1730168,market_price,false
 broadcom,market_cap_usd,1797319380471,2026-10-07,SEC shares outstanding (2026-08-28) × AVGO close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1730168,market_price,false
 broadcom,market_cap_usd,1652869340756,2026-10-14,SEC shares outstanding (2026-08-28) × AVGO close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1730168,market_price,false
@@ -243,28 +260,33 @@ broadcom,market_cap_usd,1870773933288,2026-12-18,SEC shares outstanding (2026-11
 broadcom,parent_market_cap_usd,900000000000,2026-04-12,,,legacy_import,false
 broadcom,revenue_fy_usd,63887000000,2025-11-02,SEC EDGAR annual filing,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1730168&type=10-K,sec_edgar,false
 broadcom,revenue_fy_usd,106531000000,2026-11-01,SEC EDGAR annual filing,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1730168&type=10-K,sec_edgar,true
-broadcom,total_raised_usd,0,2026-04-12,,,legacy_import,true
-cerebras,arr_usd,1000000000,2025-01-01,,,legacy_import,true
+broadcom,total_raised_usd,0,2026-04-12,,,legacy_import,false
+cerebras,arr_usd,1000000000,2025-01-01,,,legacy_import,false
 cerebras,employees,500,2025-12-01,,,legacy_import,false
-cerebras,employees,708,2026-09-29,finance.yahoo.com,https://finance.yahoo.com/quote/CBRS/profile/,research_bot,true
-cerebras,total_raised_usd,1400000000,2026-04-12,,,legacy_import,true
+cerebras,employees,708,2025-12-31,sec.gov,https://www.sec.gov/Archives/edgar/data/2021728/000162828026035214/cerebras-424b4.htm,manual,true
+cerebras,employees,708,2026-09-29,finance.yahoo.com,https://finance.yahoo.com/quote/CBRS/profile/,research_bot,false
+cerebras,market_cap_usd,34632839437,2026-12-18,"SEC shares outstanding, 10-Q cover page (2026-11-05) × CBRS close",https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm,market_price,true
+cerebras,revenue_fy_usd,509991000,2025-12-31,sec.gov,https://www.sec.gov/Archives/edgar/data/2021728/000162828026035214/cerebras-424b4.htm,manual,true
+cerebras,total_raised_usd,1400000000,2026-04-12,,,legacy_import,false
 cerebras,valuation_usd,23000000000,2026-02-01,,,legacy_import,false
-cerebras,valuation_usd,23000000000,2026-02-03,cerebras.ai,https://www.cerebras.ai/press-release/cerebras-systems-raises-usd1-billion-series-h,research_bot,true
-character-ai,arr_usd,30000000,2025-01-01,,,legacy_import,true
-character-ai,employees,100,2025-06-01,,,legacy_import,true
+cerebras,valuation_usd,23000000000,2026-02-03,cerebras.ai,https://www.cerebras.ai/press-release/cerebras-systems-raises-usd1-billion-series-h,research_bot,false
+character-ai,arr_usd,30000000,2025-01-01,,,legacy_import,false
+character-ai,employees,100,2025-06-01,,,legacy_import,false
 character-ai,total_raised_usd,193000000,2026-04-12,,,legacy_import,true
-character-ai,valuation_usd,1000000000,2025-08-01,,,legacy_import,true
-cohere,arr_usd,150000000,2025-10-01,,,legacy_import,true
+character-ai,valuation_usd,1000000000,2025-08-01,,,legacy_import,false
+cohere,arr_usd,150000000,2025-10-01,,,legacy_import,false
+cohere,arr_usd,240000000,2025-12-31,techcrunch.com,https://www.techcrunch.com/2026/02/13/coheres-240m-year-sets-stage-for-ipo/,manual,true
 cohere,employees,500,2026-01-01,,,legacy_import,true
 cohere,total_raised_usd,1540000000,2026-04-12,,,legacy_import,true
 cohere,valuation_usd,7000000000,2025-09-01,,,legacy_import,true
-copy-ai,arr_usd,15000000,2024-01-01,,,legacy_import,true
-copy-ai,employees,80,2025-06-01,,,legacy_import,true
+copy-ai,arr_usd,15000000,2024-01-01,,,legacy_import,false
+copy-ai,employees,80,2025-06-01,,,legacy_import,false
 copy-ai,total_raised_usd,16900000,2026-04-12,,,legacy_import,false
 copy-ai,total_raised_usd,19820000,2026-08-07,sacra.com,https://sacra.com/c/copyai/,research_bot,true
 coreweave,capex_usd,10000000000,2025-12-31,,,legacy_import,false
 coreweave,capex_usd,27618000000,2026-09-30,SEC 10-Q XBRL · PaymentsToAcquirePropertyPlantAndEquipment · 4 quarters 2025-10-01 to 2026-09-30,https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/0001769628-26-000465-index.htm,sec_edgar,true
-coreweave,employees,1500,2026-01-01,,,legacy_import,true
+coreweave,employees,2189,2025-12-31,sec.gov,https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm,manual,true
+coreweave,employees,1500,2026-01-01,,,legacy_import,false
 coreweave,market_cap_usd,49380620000,2026-10-02,SEC diluted weighted shares (2026-06-30) × CRWV close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628,market_price,false
 coreweave,market_cap_usd,48735950000,2026-10-07,SEC diluted weighted shares (2026-06-30) × CRWV close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628,market_price,false
 coreweave,market_cap_usd,36244780000,2026-10-14,SEC diluted weighted shares (2026-06-30) × CRWV close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628,market_price,false
@@ -311,31 +333,39 @@ coreweave,market_cap_usd,31030090000,2026-12-18,SEC diluted weighted shares (202
 coreweave,revenue_fy_usd,5131000000,2025-12-31,SEC EDGAR annual filing,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628&type=10-K,sec_edgar,true
 coreweave,total_raised_usd,12000000000,2026-04-12,,,legacy_import,true
 coreweave,valuation_usd,46000000000,2026-03-01,,,legacy_import,false
-crusoe-energy,employees,500,2026-01-01,,,legacy_import,true
-crusoe-energy,total_raised_usd,900000000,2026-04-12,,,legacy_import,true
+crusoe-energy,employees,500,2026-01-01,,,legacy_import,false
+crusoe-energy,employees,1800,2026-09-17,crusoe.ai,https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding,manual,true
+crusoe-energy,total_raised_usd,900000000,2026-04-12,,,legacy_import,false
 crusoe-energy,valuation_usd,3400000000,2025-10-01,,,legacy_import,false
 crusoe-energy,valuation_usd,30900000000,2026-09-17,crusoe.ai,https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding,research_bot,true
 databricks,arr_usd,5400000000,2026-01-01,,,legacy_import,false
-databricks,arr_usd,7000000000,2026-08-13,databricks.com,https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales,research_bot,true
-databricks,employees,8000,2026-01-01,,,legacy_import,true
+databricks,arr_usd,7000000000,2026-08-13,databricks.com,https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales,research_bot,false
+databricks,arr_usd,8000000000,2026-12-16,databricks.com,https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year,manual,true
+databricks,employees,8000,2026-01-01,,,legacy_import,false
+databricks,employees,10000,2026-12-20,databricks.com,https://www.databricks.com/company/newsroom/press-kit,manual,true
 databricks,total_raised_usd,7000000000,2026-04-12,,,legacy_import,true
 databricks,valuation_usd,134000000000,2026-02-01,,,legacy_import,false
 databricks,valuation_usd,190000000000,2026-08-13,databricks.com,https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales,research_bot,false
 databricks,valuation_usd,236000000000,2026-12-16,finance.yahoo.com,https://finance.yahoo.com/markets/stocks/articles/databricks-now-worth-236-billion-132208232.html,research_bot,true
-deepseek,arr_usd,220000000,2025-06-01,,,legacy_import,true
+deepseek,arr_usd,220000000,2025-06-01,,,legacy_import,false
 deepseek,employees,200,2025-12-01,,,legacy_import,true
-deepseek,total_raised_usd,1100000000,2026-04-12,,,legacy_import,true
-deepseek,valuation_usd,3400000000,2025-06-01,,,legacy_import,true
+deepseek,total_raised_usd,1100000000,2026-04-12,,,legacy_import,false
+deepseek,valuation_usd,3400000000,2025-06-01,,,legacy_import,false
+deepseek,valuation_usd,52000000000,2026-07-17,caixinglobal.com,https://www.caixinglobal.com/2026-07-17/deepseek-reaches-52-billion-valuation-in-round-backed-by-tencent-catl-102465358.html,manual,true
 elevenlabs,arr_usd,330000000,2025-12-01,,,legacy_import,false
-elevenlabs,arr_usd,500000000,2026-05-05,elevenlabs.io,https://elevenlabs.io/blog/500m-arr-and-new-investors,research_bot,true
-elevenlabs,employees,300,2026-01-01,,,legacy_import,true
-elevenlabs,total_raised_usd,780000000,2026-04-12,,,legacy_import,true
+elevenlabs,arr_usd,500000000,2026-05-05,elevenlabs.io,https://elevenlabs.io/blog/500m-arr-and-new-investors,research_bot,false
+elevenlabs,arr_usd,600000000,2026-09-24,techcrunch.com,https://techcrunch.com/2026/09/24/twenty-minutes-with-the-ceo-of-elevenlabs-now-reportedly-valued-at-22-billion/,manual,true
+elevenlabs,employees,300,2026-01-01,,,legacy_import,false
+elevenlabs,employees,800,2026-09-30,elevenlabs.io,https://elevenlabs.io/blog/tender-22bn,manual,true
+elevenlabs,total_raised_usd,781000000,2026-02-04,elevenlabs.io,https://elevenlabs.io/blog/series-d,manual,true
+elevenlabs,total_raised_usd,780000000,2026-04-12,,,legacy_import,false
 elevenlabs,valuation_usd,11000000000,2026-02-01,,,legacy_import,false
 elevenlabs,valuation_usd,22000000000,2026-09-30,elevenlabs.io,https://elevenlabs.io/blog/tender-22bn,research_bot,true
 fireworks-ai,arr_usd,130000000,2025-05-01,,,legacy_import,false
 fireworks-ai,arr_usd,1000000000,2026-07-16,cnbc.com,https://www.cnbc.com/2026/07/16/fireworks-nvidia-cloud-ai-startup-value.html,research_bot,true
-fireworks-ai,employees,200,2025-12-01,,,legacy_import,true
-fireworks-ai,total_raised_usd,327000000,2026-04-12,,,legacy_import,true
+fireworks-ai,employees,200,2025-12-01,,,legacy_import,false
+fireworks-ai,employees,200,2026-07-16,cnbc.com,https://www.cnbc.com/2026/07/16/fireworks-nvidia-cloud-ai-startup-value.html,manual,true
+fireworks-ai,total_raised_usd,327000000,2026-04-12,,,legacy_import,false
 fireworks-ai,valuation_usd,4000000000,2025-10-01,,,legacy_import,false
 fireworks-ai,valuation_usd,17500000000,2026-07-16,cnbc.com,https://www.cnbc.com/2026/07/16/fireworks-nvidia-cloud-ai-startup-value.html,research_bot,true
 glean,arr_usd,200000000,2025-12-01,,,legacy_import,false
@@ -348,7 +378,9 @@ glean,total_raised_usd,770000000,2026-04-16,forbes.com,https://www.forbes.com/co
 glean,valuation_usd,7200000000,2025-06-01,,,legacy_import,true
 google,capex_usd,180000000000,2025-12-31,,,legacy_import,false
 google,capex_usd,159804000000,2026-09-30,SEC 10-Q XBRL · PaymentsToAcquirePropertyPlantAndEquipment · 4 quarters 2025-10-01 to 2026-09-30,https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm,sec_edgar,true
-google,employees,183000,2025-12-01,,,legacy_import,true
+google,employees,183000,2025-12-01,,,legacy_import,false
+google,employees,190820,2025-12-31,sec.gov,https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm,manual,false
+google,employees,204757,2026-09-30,sec.gov,https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm,manual,true
 google,market_cap_usd,4201005000000,2026-10-02,SEC common shares outstanding (2026-06-30) × GOOGL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044,market_price,false
 google,market_cap_usd,4286615000000,2026-10-07,SEC common shares outstanding (2026-06-30) × GOOGL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044,market_price,false
 google,market_cap_usd,4251637200000,2026-10-14,SEC common shares outstanding (2026-06-30) × GOOGL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044,market_price,false
@@ -394,8 +426,8 @@ google,market_cap_usd,3441336480000,2026-12-17,SEC common shares outstanding (20
 google,market_cap_usd,3472932060000,2026-12-18,SEC common shares outstanding (2026-09-30) × GOOGL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044,market_price,true
 google,parent_market_cap_usd,4000000000000,2026-04-12,,,legacy_import,false
 google,revenue_fy_usd,402836000000,2025-12-31,SEC EDGAR annual filing,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044&type=10-K,sec_edgar,true
-google-deepmind,arr_usd,210100000,2026-01-01,,,legacy_import,true
-google-deepmind,employees,8429,2026-03-01,,,legacy_import,true
+google-deepmind,arr_usd,210100000,2026-01-01,,,legacy_import,false
+google-deepmind,employees,8429,2026-03-01,,,legacy_import,false
 google-deepmind,parent_market_cap_usd,4000000000000,2026-04-12,,,legacy_import,false
 google-deepmind,parent_market_cap_usd,4201005000000,2026-10-02,SEC common shares outstanding (2026-06-30) × GOOGL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044,market_price,false
 google-deepmind,parent_market_cap_usd,4286615000000,2026-10-07,SEC common shares outstanding (2026-06-30) × GOOGL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044,market_price,false
@@ -445,22 +477,25 @@ groq,total_raised_usd,1300000000,2026-04-12,,,legacy_import,false
 groq,total_raised_usd,1000000000,2026-08-17,groq.com,https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud,research_bot,true
 groq,valuation_usd,20000000000,2025-12-01,,,legacy_import,false
 groq,valuation_usd,3500000000,2026-08-17,groq.com,https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud,research_bot,true
-harvey-ai,arr_usd,190000000,2026-01-01,,,legacy_import,true
+harvey-ai,arr_usd,190000000,2026-01-01,,,legacy_import,false
+harvey-ai,arr_usd,400000000,2026-09-09,lawnext.com (LawSites),https://www.lawnext.com/2026/09/harvey-raises-another-550m-at-a-15-5b-valuation.html,manual,true
 harvey-ai,employees,300,2026-01-01,,,legacy_import,true
 harvey-ai,total_raised_usd,1000000000,2026-04-12,,,legacy_import,true
 harvey-ai,valuation_usd,11000000000,2026-03-25,,,legacy_import,false
 harvey-ai,valuation_usd,15500000000,2026-09-09,harvey.ai,https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence,research_bot,true
 hugging-face,arr_usd,130000000,2024-01-01,,,legacy_import,true
-hugging-face,employees,684,2026-02-28,,,legacy_import,true
+hugging-face,employees,684,2026-02-28,,,legacy_import,false
+hugging-face,employees,250,2026-08-29,thenextweb.com,https://thenextweb.com/news/hugging-face-nvidia-acquisition-thomas-wolf-interview,manual,true
 hugging-face,total_raised_usd,396000000,2026-04-12,,,legacy_import,true
 hugging-face,valuation_usd,4500000000,2023-08-01,,,legacy_import,true
 inflection-ai,employees,50,2025-06-01,,,legacy_import,true
 inflection-ai,total_raised_usd,1520000000,2026-04-12,,,legacy_import,true
 inflection-ai,valuation_usd,1700000000,2024-03-01,,,legacy_import,true
-intel,arr_usd,55000000000,2025-12-01,,,legacy_import,true
+intel,arr_usd,55000000000,2025-12-01,,,legacy_import,false
 intel,capex_usd,25000000000,2025-12-31,,,legacy_import,false
 intel,capex_usd,13704000000,2026-09-26,SEC 10-Q XBRL · PaymentsToAcquirePropertyPlantAndEquipment · 4 quarters 2025-09-28 to 2026-09-26,https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/0000050863-26-000191-index.htm,sec_edgar,true
-intel,employees,110000,2025-12-01,,,legacy_import,true
+intel,employees,110000,2025-12-01,,,legacy_import,false
+intel,employees,85100,2025-12-27,sec.gov,https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm,manual,true
 intel,market_cap_usd,601900520000,2026-10-02,SEC shares outstanding (2026-07-17) × INTC close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=50863,market_price,false
 intel,market_cap_usd,570577280000,2026-10-07,SEC shares outstanding (2026-07-17) × INTC close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=50863,market_price,false
 intel,market_cap_usd,494917280000,2026-10-14,SEC shares outstanding (2026-07-17) × INTC close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=50863,market_price,false
@@ -506,9 +541,10 @@ intel,market_cap_usd,311405850000,2026-12-17,SEC shares outstanding (2026-10-23)
 intel,market_cap_usd,312522000000,2026-12-18,SEC shares outstanding (2026-10-23) × INTC close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=50863,market_price,true
 intel,parent_market_cap_usd,100000000000,2026-04-12,,,legacy_import,false
 intel,revenue_fy_usd,52853000000,2025-12-27,SEC EDGAR annual filing,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=50863&type=10-K,sec_edgar,true
-intel,total_raised_usd,0,2026-04-12,,,legacy_import,true
+intel,total_raised_usd,0,2026-04-12,,,legacy_import,false
 iren,capex_usd,4949006000,2026-09-30,SEC 10-Q XBRL · PaymentsToAcquirePropertyPlantAndEquipment · 4 quarters 2025-10-01 to 2026-09-30,https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/0001878848-26-000066-index.htm,sec_edgar,true
-iren,employees,300,2026-01-01,,,legacy_import,true
+iren,employees,300,2026-01-01,,,legacy_import,false
+iren,employees,685,2026-06-30,sec.gov,https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm,manual,true
 iren,market_cap_usd,14924133426,2026-10-02,SEC shares outstanding (2026-04-30) × IREN close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1878848,market_price,false
 iren,market_cap_usd,13826980897,2026-10-07,SEC shares outstanding (2026-04-30) × IREN close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1878848,market_price,false
 iren,market_cap_usd,10921492277,2026-10-14,SEC shares outstanding (2026-04-30) × IREN close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1878848,market_price,false
@@ -555,9 +591,10 @@ iren,market_cap_usd,5067629597,2026-12-18,SEC shares outstanding (2026-04-30) ×
 iren,revenue_fy_usd,707007000,2026-06-30,SEC EDGAR annual filing,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1878848&type=10-K,sec_edgar,true
 iren,valuation_usd,4200000000,2026-04-01,,,legacy_import,false
 jasper-ai,arr_usd,88000000,2025-01-01,,,legacy_import,true
-jasper-ai,employees,1014,2025-12-01,,,legacy_import,true
+jasper-ai,employees,1014,2025-12-01,,,legacy_import,false
 jasper-ai,total_raised_usd,131000000,2026-04-12,,,legacy_import,true
-jasper-ai,valuation_usd,1500000000,2025-05-01,,,legacy_import,true
+jasper-ai,valuation_usd,1500000000,2022-10-18,prnewswire.com,https://www.prnewswire.com/news-releases/jasper-announces-125m-series-a-funding-round-bringing-total-valuation-to-1-5b-and-launches-new-browser-extension-301651733.html,manual,false
+jasper-ai,valuation_usd,1500000000,2025-05-01,,,legacy_import,false
 labelbox,employees,300,2025-12-01,,,legacy_import,true
 labelbox,total_raised_usd,189000000,2026-04-12,,,legacy_import,true
 labelbox,valuation_usd,1250000000,2026-10-14,labelbox.com,https://labelbox.com/blog/labelbox-series-e/,research_bot,true
@@ -566,13 +603,15 @@ lambda,employees,400,2025-12-01,,,legacy_import,true
 lambda,total_raised_usd,2300000000,2026-04-12,,,legacy_import,true
 lambda,valuation_usd,5000000000,2025-11-01,,,legacy_import,true
 langchain,employees,150,2025-12-01,,,legacy_import,true
-langchain,total_raised_usd,260000000,2026-04-12,,,legacy_import,true
+langchain,total_raised_usd,260000000,2026-04-12,,,legacy_import,false
+langchain,total_raised_usd,460000000,2026-11-13,finance.yahoo.com (Business Wire release),https://finance.yahoo.com/technology/ai/articles/langchain-raises-300m-enable-every-155300515.html,manual,true
 langchain,valuation_usd,1250000000,2025-10-01,,,legacy_import,false
 langchain,valuation_usd,3000000000,2026-11-13,langchain.com,https://www.langchain.com/blog/series-c,research_bot,true
-marvell,arr_usd,6000000000,2025-12-01,,,legacy_import,true
+marvell,arr_usd,6000000000,2025-12-01,,,legacy_import,false
 marvell,capex_usd,1000000000,2025-12-31,,,legacy_import,false
 marvell,capex_usd,578200000,2026-10-31,SEC 10-Q XBRL · PaymentsToAcquirePropertyPlantAndEquipment · 4 quarters 2025-11-02 to 2026-10-31,https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/0001835632-26-000034-index.htm,sec_edgar,true
-marvell,employees,8900,2025-12-01,,,legacy_import,true
+marvell,employees,8900,2025-12-01,,,legacy_import,false
+marvell,employees,7480,2026-01-31,sec.gov,https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm,manual,true
 marvell,market_cap_usd,238771101000,2026-10-02,SEC shares outstanding (2026-08-21) × MRVL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1835632,market_price,false
 marvell,market_cap_usd,249635892000,2026-10-07,SEC shares outstanding (2026-08-21) × MRVL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1835632,market_price,false
 marvell,market_cap_usd,215086032000,2026-10-14,SEC shares outstanding (2026-08-21) × MRVL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1835632,market_price,false
@@ -618,10 +657,12 @@ marvell,market_cap_usd,155164767000,2026-12-17,SEC shares outstanding (2026-11-2
 marvell,market_cap_usd,153860640000,2026-12-18,SEC shares outstanding (2026-11-24) × MRVL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1835632,market_price,true
 marvell,parent_market_cap_usd,80000000000,2026-04-12,,,legacy_import,false
 marvell,revenue_fy_usd,8194600000,2026-01-31,SEC EDGAR annual filing,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1835632&type=10-K,sec_edgar,true
-marvell,total_raised_usd,0,2026-04-12,,,legacy_import,true
+marvell,total_raised_usd,0,2026-04-12,,,legacy_import,false
 meta,capex_usd,125000000000,2025-12-31,,,legacy_import,false
 meta,capex_usd,104438000000,2026-09-30,SEC 10-Q XBRL · PaymentsToAcquirePropertyPlantAndEquipment · 4 quarters 2025-10-01 to 2026-09-30,https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm,sec_edgar,true
-meta,employees,72000,2026-03-01,,,legacy_import,true
+meta,employees,78865,2025-12-31,sec.gov,https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm,manual,false
+meta,employees,72000,2026-03-01,,,legacy_import,false
+meta,employees,66775,2026-09-30,sec.gov,https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm,manual,true
 meta,market_cap_usd,1868253280000,2026-10-02,SEC diluted weighted shares (2026-06-30) × META close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801,market_price,false
 meta,market_cap_usd,1850881460000,2026-10-07,SEC diluted weighted shares (2026-06-30) × META close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801,market_price,false
 meta,market_cap_usd,1892527640000,2026-10-14,SEC diluted weighted shares (2026-06-30) × META close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801,market_price,false
@@ -667,7 +708,7 @@ meta,market_cap_usd,1810877400000,2026-12-17,SEC diluted weighted shares (2026-0
 meta,market_cap_usd,1833159580000,2026-12-18,SEC diluted weighted shares (2026-09-30) × META close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801,market_price,true
 meta,parent_market_cap_usd,1500000000000,2026-04-12,,,legacy_import,false
 meta,revenue_fy_usd,200966000000,2025-12-31,SEC EDGAR annual filing,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801&type=10-K,sec_edgar,true
-meta-ai,employees,5000,2026-03-01,,,legacy_import,true
+meta-ai,employees,5000,2026-03-01,,,legacy_import,false
 meta-ai,parent_market_cap_usd,1500000000000,2026-04-12,,,legacy_import,false
 meta-ai,parent_market_cap_usd,1868253280000,2026-10-02,SEC diluted weighted shares (2026-06-30) × META close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801,market_price,false
 meta-ai,parent_market_cap_usd,1850881460000,2026-10-07,SEC diluted weighted shares (2026-06-30) × META close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801,market_price,false
@@ -712,10 +753,11 @@ meta-ai,parent_market_cap_usd,1692313560000,2026-12-15,SEC diluted weighted shar
 meta-ai,parent_market_cap_usd,1744262430000,2026-12-16,SEC diluted weighted shares (2026-09-30) × META close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801,market_price,false
 meta-ai,parent_market_cap_usd,1810877400000,2026-12-17,SEC diluted weighted shares (2026-09-30) × META close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801,market_price,false
 meta-ai,parent_market_cap_usd,1833159580000,2026-12-18,SEC diluted weighted shares (2026-09-30) × META close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801,market_price,true
-micron,arr_usd,30000000000,2025-12-01,,,legacy_import,true
+micron,arr_usd,30000000000,2025-12-01,,,legacy_import,false
 micron,capex_usd,14000000000,2025-12-31,,,legacy_import,false
 micron,capex_usd,38533000000,2026-12-03,SEC 10-Q XBRL · PaymentsToAcquirePropertyPlantAndEquipment · 4 quarters 2025-11-28 to 2026-12-03,https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/0000723125-26-000044-index.htm,sec_edgar,true
-micron,employees,48000,2025-12-01,,,legacy_import,true
+micron,employees,48000,2025-12-01,,,legacy_import,false
+micron,employees,61000,2026-09-03,sec.gov,https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm,manual,true
 micron,market_cap_usd,1213973404078,2026-10-02,SEC shares outstanding (2026-06-17) × MU close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=723125,market_price,false
 micron,market_cap_usd,1228779748288,2026-10-07,SEC shares outstanding (2026-06-17) × MU close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=723125,market_price,false
 micron,market_cap_usd,1034267900786,2026-10-14,SEC shares outstanding (2026-10-02) × MU close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=723125,market_price,false
@@ -762,10 +804,11 @@ micron,market_cap_usd,911726333634,2026-12-18,SEC shares outstanding (2026-12-10
 micron,parent_market_cap_usd,130000000000,2026-04-12,,,legacy_import,false
 micron,revenue_fy_usd,37378000000,2025-08-28,SEC EDGAR annual filing,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=723125&type=10-K,sec_edgar,false
 micron,revenue_fy_usd,133188000000,2026-09-03,SEC EDGAR annual filing,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=723125&type=10-K,sec_edgar,true
-micron,total_raised_usd,0,2026-04-12,,,legacy_import,true
+micron,total_raised_usd,0,2026-04-12,,,legacy_import,false
 microsoft,capex_usd,150000000000,2025-12-31,,,legacy_import,false
 microsoft,capex_usd,135921000000,2026-09-30,SEC 10-Q XBRL · PaymentsToAcquirePropertyPlantAndEquipment · 4 quarters 2025-10-01 to 2026-09-30,https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm,sec_edgar,true
-microsoft,employees,228000,2025-12-01,,,legacy_import,true
+microsoft,employees,228000,2025-12-01,,,legacy_import,false
+microsoft,employees,223000,2026-06-30,sec.gov,https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm,manual,true
 microsoft,market_cap_usd,3842942557957,2026-10-02,SEC shares outstanding (2026-07-23) × MSFT close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019,market_price,false
 microsoft,market_cap_usd,3933756979312,2026-10-07,SEC shares outstanding (2026-07-23) × MSFT close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019,market_price,false
 microsoft,market_cap_usd,3962939373092,2026-10-14,SEC shares outstanding (2026-07-23) × MSFT close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019,market_price,false
@@ -811,23 +854,27 @@ microsoft,market_cap_usd,3261584647238,2026-12-17,SEC shares outstanding (2026-1
 microsoft,market_cap_usd,3357753866687,2026-12-18,SEC shares outstanding (2026-10-22) × MSFT close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019,market_price,true
 microsoft,parent_market_cap_usd,3000000000000,2026-04-12,,,legacy_import,false
 microsoft,revenue_fy_usd,331839000000,2026-06-30,SEC EDGAR annual filing,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019&type=10-K,sec_edgar,true
-midjourney,arr_usd,500000000,2025-01-01,,,legacy_import,true
-midjourney,employees,150,2025-12-01,,,legacy_import,true
+midjourney,arr_usd,500000000,2025-01-01,,,legacy_import,false
+midjourney,employees,150,2025-12-01,,,legacy_import,false
 midjourney,total_raised_usd,0,2026-04-12,,,legacy_import,true
-midjourney,valuation_usd,10000000000,2025-12-01,,,legacy_import,true
-minimax,arr_usd,79000000,2025-01-01,,,legacy_import,true
+midjourney,valuation_usd,10000000000,2025-12-01,,,legacy_import,false
+minimax,arr_usd,79000000,2025-01-01,,,legacy_import,false
+minimax,arr_usd,800000000,2026-08-26,yicaiglobal.com,https://www.yicaiglobal.com/news/minimaxs-shares-rise-after-chinese-ai-firm-narrows-loss-grows-revenue-in-first-half,manual,true
 minimax,employees,428,2025-12-31,,,legacy_import,true
+minimax,revenue_fy_usd,79000000,2025-12-31,minimax.io,https://www.minimax.io/news/MiniMax-global-announces-full-year-2025-financial-results,manual,true
 minimax,total_raised_usd,1150000000,2026-04-12,,,legacy_import,true
-minimax,valuation_usd,4000000000,2026-01-01,,,legacy_import,true
-mistral-ai,arr_usd,300000000,2025-09-01,,,legacy_import,true
+minimax,valuation_usd,4000000000,2026-01-01,,,legacy_import,false
+mistral-ai,arr_usd,300000000,2025-09-01,,,legacy_import,false
+mistral-ai,arr_usd,400000000,2026-02-01,techcrunch.com,https://techcrunch.com/2026/07/04/what-is-mistral-ai-everything-to-know-about-the-openai-competitor/,manual,true
 mistral-ai,employees,862,2026-02-28,,,legacy_import,true
 mistral-ai,total_raised_usd,3050000000,2026-04-12,,,legacy_import,true
 mistral-ai,valuation_usd,14000000000,2026-01-01,,,legacy_import,false
 mistral-ai,valuation_usd,24000000000,2026-09-07,finance.yahoo.com,https://finance.yahoo.com/technology/ai/articles/mistral-ai-exceeds-24-billion-053400987.html,research_bot,true
 modal,arr_usd,300000000,2026-05-21,modal.com,https://modal.com/blog/modal-series-c,research_bot,false
 modal,arr_usd,1000000000,2026-10-14,modal.com,https://modal.com/blog/1-billion-annualized-run-rate-series-d,research_bot,true
-modal,employees,80,2025-12-01,,,legacy_import,true
-modal,total_raised_usd,100000000,2026-04-12,,,legacy_import,true
+modal,employees,80,2025-12-01,,,legacy_import,false
+modal,employees,200,2026-10-14,modal.com,https://modal.com/blog/1-billion-annualized-run-rate-series-d,manual,true
+modal,total_raised_usd,100000000,2026-04-12,,,legacy_import,false
 modal,valuation_usd,2500000000,2026-02-01,,,legacy_import,false
 modal,valuation_usd,4650000000,2026-05-21,modal.com,https://modal.com/blog/modal-series-c,research_bot,false
 modal,valuation_usd,15750000000,2026-10-14,modal.com,https://modal.com/blog/1-billion-annualized-run-rate-series-d,research_bot,true
@@ -837,7 +884,8 @@ moonshot-ai,total_raised_usd,1200000000,2026-04-12,,,legacy_import,false
 moonshot-ai,total_raised_usd,5500000000,2026-09-03,finance.yahoo.com,https://finance.yahoo.com/technology/ai/articles/moonshot-ai-confidentially-files-hong-122635290.html,research_bot,true
 moonshot-ai,valuation_usd,18000000000,2026-03-01,,,legacy_import,false
 moonshot-ai,valuation_usd,50000000000,2026-10-06,japantimes.co.jp,https://www.japantimes.co.jp/business/2026/10/06/moonshot-ai-ipo-plans/,research_bot,true
-nebius,employees,1200,2026-01-01,,,legacy_import,true
+nebius,employees,1500,2025-12-31,sec.gov,https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm,manual,true
+nebius,employees,1200,2026-01-01,,,legacy_import,false
 nebius,market_cap_usd,21326800486,2026-12-11,"SEC common shares outstanding (2025-12-31, 1 per Class A share) × NBIS close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1513845,market_price,false
 nebius,market_cap_usd,21354632352,2026-12-14,"SEC common shares outstanding (2025-12-31, 1 per Class A share) × NBIS close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1513845,market_price,false
 nebius,market_cap_usd,21650662208,2026-12-15,"SEC common shares outstanding (2025-12-31, 1 per Class A share) × NBIS close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1513845,market_price,false
@@ -848,7 +896,8 @@ nebius,revenue_fy_usd,529800000,2025-12-31,SEC EDGAR annual filing,https://www.s
 nebius,total_raised_usd,2700000000,2026-04-12,,,legacy_import,true
 nebius,valuation_usd,9500000000,2026-04-01,,,legacy_import,false
 nvidia,capex_usd,10140000000,2026-10-25,SEC 10-Q XBRL · PaymentsToAcquireProductiveAssets · 4 quarters 2025-10-27 to 2026-10-25,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm,sec_edgar,true
-nvidia,employees,36000,2026-01-01,,,legacy_import,true
+nvidia,employees,36000,2026-01-01,,,legacy_import,false
+nvidia,employees,42000,2026-01-25,sec.gov,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm,manual,true
 nvidia,market_cap_usd,5638195000000,2026-10-02,SEC shares outstanding (2026-08-21) × NVDA close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810,market_price,false
 nvidia,market_cap_usd,5723027000000,2026-10-07,SEC shares outstanding (2026-08-21) × NVDA close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810,market_price,false
 nvidia,market_cap_usd,5333330000000,2026-10-14,SEC shares outstanding (2026-08-21) × NVDA close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810,market_price,false
@@ -894,24 +943,30 @@ nvidia,market_cap_usd,3306480000000,2026-12-17,SEC shares outstanding (2026-12-0
 nvidia,market_cap_usd,3389280000000,2026-12-18,SEC shares outstanding (2026-12-07) × NVDA close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810,market_price,true
 nvidia,parent_market_cap_usd,4500000000000,2026-04-12,,,legacy_import,false
 nvidia,revenue_fy_usd,215938000000,2026-01-25,SEC EDGAR annual filing,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810&type=10-K,sec_edgar,true
-openai,arr_usd,25000000000,2026-02-01,,,legacy_import,true
-openai,employees,4500,2026-03-01,,,legacy_import,true
+openai,arr_usd,25000000000,2026-02-01,,,legacy_import,false
+openai,arr_usd,50000000000,2026-11-30,techcrunch.com,https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/,manual,true
+openai,employees,4500,2026-03-01,,,legacy_import,false
+openai,employees,4500,2026-03-21,cnbc.com,https://www.cnbc.com/2026/03/21/openai-to-nearly-double-workforce-to-8000-by-end-2026-ft-reports.html,manual,true
 openai,total_raised_usd,120000000000,2026-04-12,,,legacy_import,true
-openai,valuation_usd,840000000000,2026-02-01,,,legacy_import,true
+openai,valuation_usd,840000000000,2026-02-01,,,legacy_import,false
+openai,valuation_usd,852000000000,2026-03-31,openai.com,https://openai.com/index/accelerating-the-next-phase-ai/,manual,true
 perplexity,arr_usd,200000000,2026-02-01,,,legacy_import,false
-perplexity,arr_usd,750000000,2026-08-23,reuters.com,https://www.reuters.com/5f374b32b07b/technology/nvidia-discusses-perplexity-investment-30-billion-plus-valuation-information-2026-08-24/,research_bot,true
+perplexity,arr_usd,750000000,2026-08-23,reuters.com,https://www.reuters.com/5f374b32b07b/technology/nvidia-discusses-perplexity-investment-30-billion-plus-valuation-information-2026-08-24/,research_bot,false
+perplexity,arr_usd,1000000000,2026-11-16,semafor.com,https://www.semafor.com/article/11/16/2026/america-needs-to-have-more-jensens-perplexity-ceo-lauds-huang-as-industry-titan,manual,true
 perplexity,employees,300,2026-01-01,,,legacy_import,true
 perplexity,total_raised_usd,1710000000,2026-04-12,,,legacy_import,true
 perplexity,valuation_usd,21210000000,2026-01-01,,,legacy_import,false
-perplexity,valuation_usd,30000000000,2026-08-24,reuters.com,https://www.reuters.com/5f374b32b07b/technology/nvidia-discusses-perplexity-investment-30-billion-plus-valuation-information-2026-08-24/,research_bot,true
+perplexity,valuation_usd,30000000000,2026-08-24,reuters.com,https://www.reuters.com/5f374b32b07b/technology/nvidia-discusses-perplexity-investment-30-billion-plus-valuation-information-2026-08-24/,research_bot,false
+perplexity,valuation_usd,35000000000,2026-12-14,techcrunch.com,https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/,manual,true
 pinecone,arr_usd,14000000,2025-01-01,,,legacy_import,true
 pinecone,employees,200,2025-12-01,,,legacy_import,true
 pinecone,total_raised_usd,138000000,2026-04-12,,,legacy_import,true
 pinecone,valuation_usd,750000000,2023-04-01,,,legacy_import,true
-qualcomm,arr_usd,42000000000,2025-12-01,,,legacy_import,true
+qualcomm,arr_usd,42000000000,2025-12-01,,,legacy_import,false
 qualcomm,capex_usd,9000000000,2025-12-31,,,legacy_import,false
 qualcomm,capex_usd,2494000000,2026-09-27,SEC 10-K XBRL · PaymentsToAcquireProductiveAssets · 4 quarters 2025-09-29 to 2026-09-27,https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/0000804328-26-000128-index.htm,sec_edgar,true
-qualcomm,employees,51000,2025-12-01,,,legacy_import,true
+qualcomm,employees,51000,2025-12-01,,,legacy_import,false
+qualcomm,employees,57000,2026-09-27,sec.gov,https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm,manual,true
 qualcomm,market_cap_usd,194113500000,2026-10-02,SEC shares outstanding (2026-07-27) × QCOM close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=804328,market_price,false
 qualcomm,market_cap_usd,185976000000,2026-10-07,SEC shares outstanding (2026-07-27) × QCOM close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=804328,market_price,false
 qualcomm,market_cap_usd,181251000000,2026-10-14,SEC shares outstanding (2026-07-27) × QCOM close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=804328,market_price,false
@@ -958,52 +1013,58 @@ qualcomm,market_cap_usd,180669500000,2026-12-18,SEC shares outstanding (2026-11-
 qualcomm,parent_market_cap_usd,200000000000,2026-04-12,,,legacy_import,false
 qualcomm,revenue_fy_usd,44284000000,2025-09-28,SEC EDGAR annual filing,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=804328&type=10-K,sec_edgar,false
 qualcomm,revenue_fy_usd,43120000000,2026-09-27,SEC EDGAR annual filing,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=804328&type=10-K,sec_edgar,true
-qualcomm,total_raised_usd,0,2026-04-12,,,legacy_import,true
+qualcomm,total_raised_usd,0,2026-04-12,,,legacy_import,false
 reka-ai,arr_usd,10900000,2025-09-01,,,legacy_import,true
 reka-ai,employees,60,2026-01-31,,,legacy_import,true
 reka-ai,total_raised_usd,168000000,2026-04-12,,,legacy_import,true
 reka-ai,valuation_usd,1000000000,2025-07-01,,,legacy_import,true
 replicate,arr_usd,5300000,2024-01-01,,,legacy_import,true
 replicate,employees,37,2024-12-01,,,legacy_import,true
+replicate,parent_market_cap_usd,133861538580,2026-12-18,SEC diluted weighted shares (2026-09-30) × NET close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1477333,market_price,true
 replicate,total_raised_usd,57900000,2026-04-12,,,legacy_import,true
-replicate,valuation_usd,350000000,2023-07-01,,,legacy_import,true
+replicate,valuation_usd,350000000,2023-07-01,,,legacy_import,false
+replicate,valuation_usd,57400000,2025-12-01,sec.gov,https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm,manual,true
 replit,arr_usd,265000000,2025-12-01,,,legacy_import,true
 replit,employees,192,2026-01-01,,,legacy_import,false
 replit,employees,251,2026-10-14,finance.yahoo.com,https://finance.yahoo.com/quote/REPI.PVT/profile/,research_bot,true
 replit,total_raised_usd,750000000,2026-04-12,,,legacy_import,true
 replit,valuation_usd,9000000000,2026-01-01,,,legacy_import,false
-replit,valuation_usd,9000000000,2026-03-11,sacra.com,https://sacra.com/c/replit/,research_bot,true
+replit,valuation_usd,9000000000,2026-03-11,siliconangle.com,https://siliconangle.com/2026/03/12/vibe-coding-startup-replit-closes-400m-round-9b-valuation/,research_bot,true
 runway,arr_usd,90000000,2025-06-01,,,legacy_import,true
 runway,employees,200,2025-12-01,,,legacy_import,false
 runway,employees,155,2026-05-15,techcrunch.com,https://techcrunch.com/2026/05/15/runway-started-by-helping-filmmakers-now-it-wants-to-beat-google-at-ai/,research_bot,true
-runway,total_raised_usd,700000000,2026-04-12,,,legacy_import,true
+runway,total_raised_usd,700000000,2026-04-12,,,legacy_import,false
+runway,total_raised_usd,860000000,2026-05-15,techcrunch.com,https://techcrunch.com/2026/05/15/runway-started-by-helping-filmmakers-now-it-wants-to-beat-google-at-ai/,manual,true
 runway,valuation_usd,5300000000,2026-02-01,,,legacy_import,true
 sambanova,employees,500,2025-12-01,,,legacy_import,true
-sambanova,total_raised_usd,1100000000,2026-04-12,,,legacy_import,true
+sambanova,total_raised_usd,1100000000,2026-04-12,,,legacy_import,false
 sambanova,valuation_usd,1600000000,2026-01-01,,,legacy_import,false
 sambanova,valuation_usd,11000000000,2026-07-08,sambanova.ai,https://sambanova.ai/press/sambanova-completes-first-close-of-1b-financing-at-11b-valuation,research_bot,true
-samsung-electronics,arr_usd,220000000000,2025-12-01,,,legacy_import,true
+samsung-electronics,arr_usd,220000000000,2025-12-01,,,legacy_import,false
 samsung-electronics,capex_usd,53000000000,2025-12-31,,,legacy_import,true
-samsung-electronics,employees,267000,2025-12-01,,,legacy_import,true
+samsung-electronics,employees,267000,2025-12-01,,,legacy_import,false
+samsung-electronics,employees,259149,2025-12-31,news.samsung.com,https://news.samsung.com/uk/fast-facts,manual,true
 samsung-electronics,parent_market_cap_usd,350000000000,2026-04-12,,,legacy_import,true
-samsung-electronics,total_raised_usd,0,2026-04-12,,,legacy_import,true
-scale-ai,arr_usd,2000000000,2025-01-01,,,legacy_import,true
+samsung-electronics,total_raised_usd,0,2026-04-12,,,legacy_import,false
+scale-ai,arr_usd,2000000000,2025-01-01,,,legacy_import,false
 scale-ai,employees,1500,2025-12-01,,,legacy_import,false
-scale-ai,employees,1000,2026-04-17,scale.com,https://scale.com/about,research_bot,true
+scale-ai,employees,1000,2026-04-17,scale.com,https://scale.com/about,research_bot,false
+scale-ai,employees,1300,2026-05-14,forbes.com.au,https://www.forbes.com.au/news/innovation/inside-scale-ais-business-after-metas-bombshell-14-billion-deal/,manual,true
 scale-ai,total_raised_usd,15900000000,2026-04-12,,,legacy_import,true
 scale-ai,valuation_usd,29200000000,2025-06-01,,,legacy_import,false
 scale-ai,valuation_usd,29000000000,2025-06-12,scale.com,https://scale.com/about,research_bot,true
-sk-hynix,arr_usd,45000000000,2025-12-01,,,legacy_import,true
+sk-hynix,arr_usd,45000000000,2025-12-01,,,legacy_import,false
 sk-hynix,capex_usd,15000000000,2025-12-31,,,legacy_import,true
 sk-hynix,employees,35000,2025-12-01,,,legacy_import,true
 sk-hynix,parent_market_cap_usd,120000000000,2026-04-12,,,legacy_import,true
-sk-hynix,total_raised_usd,0,2026-04-12,,,legacy_import,true
+sk-hynix,total_raised_usd,0,2026-04-12,,,legacy_import,false
 snorkel-ai,arr_usd,148000000,2025-01-01,,,legacy_import,false
 snorkel-ai,arr_usd,375000000,2026-09-22,snorkel.ai,https://snorkel.ai/blog/data-2-0-and-the-research-era-of-ai-data/,research_bot,true
 snorkel-ai,employees,776,2025-12-01,,,legacy_import,true
 snorkel-ai,total_raised_usd,238000000,2026-04-12,,,legacy_import,true
 snorkel-ai,valuation_usd,1300000000,2025-05-01,,,legacy_import,false
 snorkel-ai,valuation_usd,3500000000,2026-09-22,snorkel.ai,https://snorkel.ai/blog/data-2-0-and-the-research-era-of-ai-data/,research_bot,true
+spacex,market_cap_usd,2091483811186,2026-12-18,"SEC shares outstanding, 10-Q cover page (2026-10-15) × SPCX close",https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,market_price,true
 stability-ai,arr_usd,50000000,2024-01-01,,,legacy_import,true
 stability-ai,employees,190,2026-01-31,,,legacy_import,true
 stability-ai,total_raised_usd,399000000,2026-04-12,,,legacy_import,false
@@ -1025,9 +1086,10 @@ together-ai,total_raised_usd,533500000,2026-04-12,,,legacy_import,false
 together-ai,total_raised_usd,1300000000,2026-07-01,finance.yahoo.com,https://finance.yahoo.com/technology/ai/articles/together-ai-raises-800-million-180132872.html,research_bot,true
 together-ai,valuation_usd,3300000000,2025-02-01,,,legacy_import,false
 together-ai,valuation_usd,8300000000,2026-07-01,finance.yahoo.com,https://finance.yahoo.com/technology/ai/articles/together-ai-raises-800-million-180132872.html,research_bot,true
-tsmc,arr_usd,85000000000,2025-12-01,,,legacy_import,true
+tsmc,arr_usd,85000000000,2025-12-01,,,legacy_import,false
 tsmc,capex_usd,38000000000,2025-12-31,,,legacy_import,true
-tsmc,employees,73000,2025-12-01,,,legacy_import,true
+tsmc,employees,73000,2025-12-01,,,legacy_import,false
+tsmc,employees,90557,2025-12-31,sec.gov,https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm,manual,true
 tsmc,market_cap_usd,1716577528143,2026-12-11,"SEC shares outstanding (2025-12-31, 5 per ADS) × TSM close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179,market_price,false
 tsmc,market_cap_usd,1676278385037,2026-12-14,"SEC shares outstanding (2025-12-31, 5 per ADS) × TSM close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179,market_price,false
 tsmc,market_cap_usd,1646248521642,2026-12-15,"SEC shares outstanding (2025-12-31, 5 per ADS) × TSM close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179,market_price,false
@@ -1035,21 +1097,26 @@ tsmc,market_cap_usd,1729180735060,2026-12-16,"SEC shares outstanding (2025-12-31
 tsmc,market_cap_usd,1851945306143,2026-12-17,"SEC shares outstanding (2025-12-31, 5 per ADS) × TSM close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179,market_price,false
 tsmc,market_cap_usd,1841520431285,2026-12-18,"SEC shares outstanding (2025-12-31, 5 per ADS) × TSM close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179,market_price,true
 tsmc,parent_market_cap_usd,900000000000,2026-04-12,,,legacy_import,false
-tsmc,total_raised_usd,0,2026-04-12,,,legacy_import,true
+tsmc,total_raised_usd,0,2026-04-12,,,legacy_import,false
 weaviate,arr_usd,12300000,2024-10-01,,,legacy_import,true
 weaviate,employees,81,2026-02-28,,,legacy_import,true
-weaviate,total_raised_usd,67700000,2026-04-12,,,legacy_import,true
-weaviate,valuation_usd,200000000,2025-10-01,,,legacy_import,true
+weaviate,total_raised_usd,67700000,2023-04-21,siliconangle.com,https://siliconangle.com/2023/04/21/weaviate-reels-50m-ai-optimized-vector-database/,manual,false
+weaviate,total_raised_usd,67700000,2026-04-12,,,legacy_import,false
+weaviate,valuation_usd,200000000,2025-10-01,,,legacy_import,false
 weights-biases,employees,300,2025-03-01,,,legacy_import,true
+weights-biases,parent_market_cap_usd,31030090000,2026-12-18,SEC diluted weighted shares (2026-09-30) × CRWV close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628,market_price,true
 weights-biases,total_raised_usd,250000000,2026-04-12,,,legacy_import,true
-weights-biases,valuation_usd,1700000000,2025-03-01,,,legacy_import,true
+weights-biases,valuation_usd,1700000000,2025-03-01,,,legacy_import,false
+weights-biases,valuation_usd,1000000000,2025-05-05,sec.gov,https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm,manual,true
 xai,arr_usd,500000000,2025-12-01,,,legacy_import,true
 xai,employees,1500,2026-01-01,,,legacy_import,true
+xai,parent_market_cap_usd,2091483811186,2026-12-18,"SEC shares outstanding, 10-Q cover page (2026-10-15) × SPCX close",https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,market_price,true
 xai,total_raised_usd,32000000000,2026-04-12,,,legacy_import,true
-xai,valuation_usd,250000000000,2026-02-01,,,legacy_import,true
+xai,valuation_usd,250000000000,2026-02-01,,,legacy_import,false
 xiaomi-mimo,employees,33000,2025-12-01,,,legacy_import,true
 xiaomi-mimo,parent_market_cap_usd,111000000000,2026-04-12,,,legacy_import,true
-zhipu-ai,arr_usd,53000000,2025-12-01,,,legacy_import,true
+zhipu-ai,arr_usd,53000000,2025-12-01,,,legacy_import,false
+zhipu-ai,arr_usd,1600000000,2026-08-31,caixinglobal.com,https://www.caixinglobal.com/2026-09-01/zhipu-revenue-rises-nearly-400-as-cloud-business-gains-ground-102480471.html,manual,true
 zhipu-ai,employees,500,2026-01-01,,,legacy_import,true
 zhipu-ai,total_raised_usd,1000000000,2026-04-12,,,legacy_import,true
-zhipu-ai,valuation_usd,31300000000,2026-03-01,,,legacy_import,true
+zhipu-ai,valuation_usd,31300000000,2026-03-01,,,legacy_import,false
