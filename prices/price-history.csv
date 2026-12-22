@@ -39652,3 +39652,11 @@ date,model,input_usd_per_m,output_usd_per_m,cache_read_usd_per_m
 2026-12-21,reka-edge,0.1,0.1,
 2026-12-21,gpt-audio-mini,0.6,2.4,
 2026-12-21,claude-sonnet-5-5,2,10,0.1
+2026-12-22,gpt-oss-120b,0.09,0.36,
+2026-12-22,deepseek-v4-1-flash-1214-batch,0.045,0.171,0.002
+2026-12-22,deepseek-v4-1-flash-1214,0.034,0.46,0.009
+2026-12-22,gemma-3-4b-it,0.04,0.05,0.02
+2026-12-22,ergo-1-0-batch,0.4,1.25,0.015
+2026-12-22,glm-5-3-flash,0.11,0.6,0.02
+2026-12-22,dolphin-mistral-24b-venice-edition,0.1,0.45,
+2026-12-22,deepseek-v4-pro-0813,1.32,3.96,0.044
