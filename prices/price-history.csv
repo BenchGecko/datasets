@@ -17797,3 +17797,29 @@ date,model,input_usd_per_m,output_usd_per_m,cache_read_usd_per_m,seller
 2026-12-24,gpt-audio-mini,0.6,2.4,,OpenAI
 2026-12-24,claude-sonnet-5-5,2,10,0.1,Anthropic
 2026-12-24,muse-spark-1-2,1.25,4.25,0.15,Meta
+2026-12-25,deepseek-v4-1-flash-1214-batch,0.025,0.15,0.001,Morph
+2026-12-25,extract,0.04,0,,ScaleDown
+2026-12-25,schematron-v2-turbo,0.03,0.15,0.03,InferenceNet
+2026-12-25,fugu-ultra-v2,5,30,0.5,Sakana AI
+2026-12-25,sakana-namazu,1.9,6,0.3,Sakana AI
+2026-12-25,summarize,0.04,0,,ScaleDown
+2026-12-25,kimi-k3-tee,2.3,12,0.17411,Chutes
+2026-12-25,midm-k-3-0-pro,0.2,0.8,0.04,KT
+2026-12-25,deepseek-v4-pro,0.89,1.5069,0.2,Relace
+2026-12-25,subq-savant-1-5,0.05,0.25,0.005,Subquadratic
+2026-12-25,toolcall-fast,0.04,0,,ScaleDown
+2026-12-25,juice-1,4,22,,Juice
+2026-12-25,fugu-ultra,5,30,0.5,Sakana AI
+2026-12-25,ergo-1-0-batch,0.5,1.366,0.015,Morph
+2026-12-25,ember-1,3,15,0.3,Fireworks
+2026-12-25,fugu-max,2,6,0.25,Sakana AI
+2026-12-25,ternary-bonsai-2-27b,0.075,0.5,0.0375,Darkbloom
+2026-12-25,ternary-bonsai-2-9b,0.08,0.13,0.04,Darkbloom
+2026-12-25,motif-3,0.3,1.2,0.06,KT
+2026-12-25,particle-1,0.07,0.5,0.03,Particle AI
+2026-12-25,daisyrose-27b,0.2,2.5,0.05,DeepInfra
+2026-12-25,schematron-v2-small,0.05,0.23,0.05,InferenceNet
+2026-12-25,qwen3-30b-a3b-instruct-2507,0.09,0.3,,SiliconFlow
+2026-12-25,deepseek-v4-1-flash-1214-batch,0.027,0.159,0.001,Morph
+2026-12-25,ergo-1-0-batch,0.485,1.466,0.015,Morph
+2026-12-25,kimi-k3-2-flash,0.3,1.2,0.006,Moonshot AI
