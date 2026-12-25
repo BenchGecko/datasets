@@ -24,7 +24,8 @@ alibaba-qwen,market_cap_usd,194257813076,2026-12-18,"SEC common shares outstandi
 alibaba-qwen,market_cap_usd,196766163604,2026-12-21,"SEC common shares outstanding (2026-03-31, 8 per ADS) × BABA close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1577552,market_price,false
 alibaba-qwen,market_cap_usd,194025558398,2026-12-22,"SEC common shares outstanding (2026-03-31, 8 per ADS) × BABA close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1577552,market_price,false
 alibaba-qwen,market_cap_usd,196603585329,2026-12-22,"SEC common shares outstanding (2026-03-31, 8 per ADS) × BABA close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1577552,market_price,false
-alibaba-qwen,market_cap_usd,197695182318,2026-12-23,"SEC common shares outstanding (2026-03-31, 8 per ADS) × BABA close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1577552,market_price,true
+alibaba-qwen,market_cap_usd,197695182318,2026-12-23,"SEC common shares outstanding (2026-03-31, 8 per ADS) × BABA close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1577552,market_price,false
+alibaba-qwen,market_cap_usd,198090015271,2026-12-24,"SEC common shares outstanding (2026-03-31, 8 per ADS) × BABA close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1577552,market_price,true
 alibaba-qwen,net_income_q_usd,6705000000,2024-12-31,"Alibaba Group HKEX announcement, December quarter 2024 results",https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0220/2025022000639.pdf,manual,false
 alibaba-qwen,net_income_q_usd,1706000000,2025-03-31,"Alibaba Group HKEX announcement, March quarter 2025 results",https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0515/2025051500869.pdf,manual,false
 alibaba-qwen,net_income_q_usd,6019000000,2025-06-30,"Alibaba Group HKEX announcement, June quarter 2025 results",https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0829/2025082901540.pdf,manual,false
@@ -96,7 +97,8 @@ amazon-aws,market_cap_usd,2858777505340,2026-12-18,SEC shares outstanding (2026-
 amazon-aws,market_cap_usd,2915438350064,2026-12-21,SEC shares outstanding (2026-10-21) × AMZN close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724,market_price,false
 amazon-aws,market_cap_usd,2939227254337,2026-12-22,SEC shares outstanding (2026-10-21) × AMZN close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724,market_price,false
 amazon-aws,market_cap_usd,2950148524026,2026-12-22,SEC shares outstanding (2026-10-21) × AMZN close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724,market_price,false
-amazon-aws,market_cap_usd,2954581910731,2026-12-23,SEC shares outstanding (2026-10-21) × AMZN close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724,market_price,true
+amazon-aws,market_cap_usd,2954581910731,2026-12-23,SEC shares outstanding (2026-10-21) × AMZN close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724,market_price,false
+amazon-aws,market_cap_usd,2965070654888,2026-12-24,SEC shares outstanding (2026-10-21) × AMZN close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724,market_price,true
 amazon-aws,net_income_q_usd,20004000000,2024-12-31,SEC 10-K (filed 2026-02-06),https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.htm,sec_edgar,false
 amazon-aws,net_income_q_usd,17127000000,2025-03-31,SEC 10-Q (filed 2026-04-30),https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/0001018724-26-000014-index.htm,sec_edgar,false
 amazon-aws,net_income_q_usd,18164000000,2025-06-30,SEC 10-Q (filed 2026-07-31),https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/0001018724-26-000026-index.htm,sec_edgar,false
@@ -168,7 +170,8 @@ amd,market_cap_usd,841102345803,2026-12-18,SEC shares outstanding (2026-10-28) �
 amd,market_cap_usd,828145656520,2026-12-21,SEC shares outstanding (2026-10-28) × AMD close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2488,market_price,false
 amd,market_cap_usd,771866062502,2026-12-22,SEC shares outstanding (2026-10-28) × AMD close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2488,market_price,false
 amd,market_cap_usd,780091100066,2026-12-22,SEC shares outstanding (2026-10-28) × AMD close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2488,market_price,false
-amd,market_cap_usd,799739345333,2026-12-23,SEC shares outstanding (2026-10-28) × AMD close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2488,market_price,true
+amd,market_cap_usd,799739345333,2026-12-23,SEC shares outstanding (2026-10-28) × AMD close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2488,market_price,false
+amd,market_cap_usd,789045976456,2026-12-24,SEC shares outstanding (2026-10-28) × AMD close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2488,market_price,true
 amd,net_income_q_usd,482000000,2024-12-28,SEC 10-K (filed 2026-02-04),https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.htm,sec_edgar,false
 amd,net_income_q_usd,709000000,2025-03-29,SEC 10-Q (filed 2026-05-06),https://www.sec.gov/Archives/edgar/data/2488/000000248826000076/0000002488-26-000076-index.htm,sec_edgar,false
 amd,net_income_q_usd,872000000,2025-06-28,SEC 10-Q (filed 2026-08-05),https://www.sec.gov/Archives/edgar/data/2488/000000248826000123/0000002488-26-000123-index.htm,sec_edgar,false
@@ -198,7 +201,8 @@ anthropic,market_cap_usd,2049969927739,2026-12-18,"SEC shares outstanding after 
 anthropic,market_cap_usd,1963116877986,2026-12-21,"SEC shares outstanding after the IPO, final prospectus (2026-11-19) × ANT close",https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,market_price,false
 anthropic,market_cap_usd,1822327687747,2026-12-22,"SEC shares outstanding after the IPO, final prospectus (2026-11-19) × ANT close",https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,market_price,false
 anthropic,market_cap_usd,1854398539908,2026-12-22,"SEC shares outstanding after the IPO, final prospectus (2026-11-19) × ANT close",https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,market_price,false
-anthropic,market_cap_usd,2021415500423,2026-12-23,"SEC shares outstanding after the IPO, final prospectus (2026-11-19) × ANT close",https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,market_price,true
+anthropic,market_cap_usd,2021415500423,2026-12-23,"SEC shares outstanding after the IPO, final prospectus (2026-11-19) × ANT close",https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,market_price,false
+anthropic,market_cap_usd,2076144819446,2026-12-24,"SEC shares outstanding after the IPO, final prospectus (2026-11-19) × ANT close",https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,market_price,true
 anthropic,net_income_q_usd,-6592000000,2025-03-31,"Anthropic prospectus (424B4), SEC",https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,manual,false
 anthropic,net_income_q_usd,-6377000000,2025-06-30,"Anthropic prospectus (424B4), SEC",https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,manual,false
 anthropic,net_income_q_usd,-12138000000,2025-09-30,"Anthropic prospectus (424B4), SEC",https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm,manual,false
@@ -236,7 +240,8 @@ anysphere,parent_market_cap_usd,2091483811186,2026-12-18,"SEC shares outstanding
 anysphere,parent_market_cap_usd,2061198039115,2026-12-21,"SEC shares outstanding, 10-Q cover page (2026-10-15) × SPCX close",https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,market_price,false
 anysphere,parent_market_cap_usd,2026837947931,2026-12-22,"SEC shares outstanding, 10-Q cover page (2026-10-15) × SPCX close",https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,market_price,false
 anysphere,parent_market_cap_usd,2041912928648,2026-12-22,"SEC shares outstanding, 10-Q cover page (2026-10-15) × SPCX close",https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,market_price,false
-anysphere,parent_market_cap_usd,2103842579161,2026-12-23,"SEC shares outstanding, 10-Q cover page (2026-10-15) × SPCX close",https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,market_price,true
+anysphere,parent_market_cap_usd,2103842579161,2026-12-23,"SEC shares outstanding, 10-Q cover page (2026-10-15) × SPCX close",https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,market_price,false
+anysphere,parent_market_cap_usd,2107102034451,2026-12-24,"SEC shares outstanding, 10-Q cover page (2026-10-15) × SPCX close",https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,market_price,true
 anysphere,total_raised_usd,3500000000,2026-04-12,,,legacy_import,false
 anysphere,total_raised_usd,3300000000,2026-05-19,CNBC Disruptor 50,https://www.cnbc.com/2026/05/19/cursor-cnbc-disruptor-50-ranking.html,manual,true
 anysphere,valuation_usd,29300000000,2025-11-01,,,legacy_import,false
@@ -289,7 +294,8 @@ applied-digital,market_cap_usd,3501643081,2026-12-17,SEC shares outstanding (202
 applied-digital,market_cap_usd,3710290208,2026-12-18,SEC shares outstanding (2026-10-06) × APLD close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1144879,market_price,false
 applied-digital,market_cap_usd,3441165653,2026-12-21,SEC shares outstanding (2026-10-06) × APLD close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1144879,market_price,false
 applied-digital,market_cap_usd,3215887234,2026-12-22,SEC shares outstanding (2026-10-06) × APLD close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1144879,market_price,false
-applied-digital,market_cap_usd,3229494655,2026-12-22,SEC shares outstanding (2026-10-06) × APLD close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1144879,market_price,true
+applied-digital,market_cap_usd,3229494655,2026-12-22,SEC shares outstanding (2026-10-06) × APLD close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1144879,market_price,false
+applied-digital,market_cap_usd,3556072766,2026-12-24,SEC shares outstanding (2026-10-06) × APLD close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1144879,market_price,true
 applied-digital,net_income_q_usd,-138726000,2024-11-30,SEC 10-Q (filed 2026-01-08),https://www.sec.gov/Archives/edgar/data/1144879/000114487926000006/0001144879-26-000006-index.htm,sec_edgar,false
 applied-digital,net_income_q_usd,-35555000,2025-02-28,SEC 10-Q (filed 2026-04-08),https://www.sec.gov/Archives/edgar/data/1144879/000114487926000030/0001144879-26-000030-index.htm,sec_edgar,false
 applied-digital,net_income_q_usd,-52537000,2025-05-31,SEC 10-K (filed 2026-07-29),https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/0001144879-26-000048-index.htm,sec_edgar,false
@@ -326,7 +332,8 @@ asml,market_cap_usd,552854661206,2026-12-18,"SEC common shares outstanding (2025
 asml,market_cap_usd,542883906212,2026-12-21,"SEC common shares outstanding (2025-12-31, 1 per New York Registry share) × ASML close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=937966,market_price,false
 asml,market_cap_usd,517623632448,2026-12-22,"SEC common shares outstanding (2025-12-31, 1 per New York Registry share) × ASML close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=937966,market_price,false
 asml,market_cap_usd,520313847750,2026-12-22,"SEC common shares outstanding (2025-12-31, 1 per New York Registry share) × ASML close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=937966,market_price,false
-asml,market_cap_usd,526098966902,2026-12-23,"SEC common shares outstanding (2025-12-31, 1 per New York Registry share) × ASML close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=937966,market_price,true
+asml,market_cap_usd,526098966902,2026-12-23,"SEC common shares outstanding (2025-12-31, 1 per New York Registry share) × ASML close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=937966,market_price,false
+asml,market_cap_usd,518209467299,2026-12-24,"SEC common shares outstanding (2025-12-31, 1 per New York Registry share) × ASML close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=937966,market_price,true
 asml,net_income_q_usd,2873231129,2024-12-31,"ASML Form 6-K, US GAAP statements Q3 2025",https://www.sec.gov/Archives/edgar/data/937966/000162828025045043/financialstatementsusgaa.htm,manual,false
 asml,net_income_q_usd,2475823623,2025-03-30,"ASML Form 6-K, US GAAP statements Q3 2025",https://www.sec.gov/Archives/edgar/data/937966/000162828025045043/financialstatementsusgaa.htm,manual,false
 asml,net_income_q_usd,2591627739,2025-06-29,"ASML Form 6-K, US GAAP statements Q3 2025",https://www.sec.gov/Archives/edgar/data/937966/000162828025045043/financialstatementsusgaa.htm,manual,false
@@ -355,7 +362,8 @@ baidu,employees,33500,2025-12-31,sec.gov,https://www.sec.gov/Archives/edgar/data
 baidu,employees,30900,2026-06-30,Baidu Interim Report 2026 (HKEX),https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0917/2026091701609.pdf,manual,true
 baidu,market_cap_usd,21408640739,2026-12-22,"SEC 20-F ordinary shares, 8 per ADS (2025-12-31) × BIDU close",https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm,market_price,false
 baidu,market_cap_usd,21483496126,2026-12-22,"SEC 20-F ordinary shares, 8 per ADS (2025-12-31) × BIDU close",https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm,market_price,false
-baidu,market_cap_usd,21381420598,2026-12-23,"SEC 20-F ordinary shares, 8 per ADS (2025-12-31) × BIDU close",https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm,market_price,true
+baidu,market_cap_usd,21381420598,2026-12-23,"SEC 20-F ordinary shares, 8 per ADS (2025-12-31) × BIDU close",https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm,market_price,false
+baidu,market_cap_usd,21575364102,2026-12-24,"SEC 20-F ordinary shares, 8 per ADS (2025-12-31) × BIDU close",https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm,market_price,true
 baidu,net_income_q_usd,711000000,2024-12-31,"Baidu Form 6-K, 4Q24 results",https://www.sec.gov/Archives/edgar/data/1329099/000119312525028182/d896079dex991.htm,manual,false
 baidu,net_income_q_usd,1063000000,2025-03-31,"Baidu Form 6-K, 1Q25 results",https://www.sec.gov/Archives/edgar/data/1329099/000119312525123961/d58002dex991.htm,manual,false
 baidu,net_income_q_usd,1022000000,2025-06-30,"Baidu Form 6-K, 2Q25 results",https://www.sec.gov/Archives/edgar/data/1329099/000119312525183792/d938996dex991.htm,manual,false
@@ -433,7 +441,8 @@ broadcom,market_cap_usd,1870773933288,2026-12-18,SEC shares outstanding (2026-11
 broadcom,market_cap_usd,1912585886176,2026-12-21,SEC shares outstanding (2026-11-27) × AVGO close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1730168,market_price,false
 broadcom,market_cap_usd,1835659547224,2026-12-22,SEC shares outstanding (2026-11-27) × AVGO close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1730168,market_price,false
 broadcom,market_cap_usd,1860679743289,2026-12-22,SEC shares outstanding (2026-11-27) × AVGO close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1730168,market_price,false
-broadcom,market_cap_usd,1911916129494,2026-12-23,SEC shares outstanding (2026-11-27) × AVGO close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1730168,market_price,true
+broadcom,market_cap_usd,1911916129494,2026-12-23,SEC shares outstanding (2026-11-27) × AVGO close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1730168,market_price,false
+broadcom,market_cap_usd,1905840479589,2026-12-24,SEC shares outstanding (2026-11-27) × AVGO close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1730168,market_price,true
 broadcom,net_income_q_usd,5503000000,2025-02-02,SEC 10-Q (filed 2026-09-10),https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/0001730168-26-000080-index.htm,sec_edgar,false
 broadcom,net_income_q_usd,4965000000,2025-05-04,SEC 10-Q (filed 2026-09-10),https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/0001730168-26-000080-index.htm,sec_edgar,false
 broadcom,net_income_q_usd,4140000000,2025-08-03,SEC 10-Q (filed 2026-09-10),https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/0001730168-26-000080-index.htm,sec_edgar,false
@@ -464,7 +473,8 @@ cerebras,market_cap_usd,34632839437,2026-12-18,"SEC shares outstanding, 10-Q cov
 cerebras,market_cap_usd,34355815602,2026-12-21,"SEC shares outstanding, 10-Q cover page (2026-11-05) × CBRS close",https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm,market_price,false
 cerebras,market_cap_usd,31077700222,2026-12-22,"SEC shares outstanding, 10-Q cover page (2026-11-05) × CBRS close",https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm,market_price,false
 cerebras,market_cap_usd,31121440827,2026-12-22,"SEC shares outstanding, 10-Q cover page (2026-11-05) × CBRS close",https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm,market_price,false
-cerebras,market_cap_usd,31663338329,2026-12-23,"SEC shares outstanding, 10-Q cover page (2026-11-05) × CBRS close",https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm,market_price,true
+cerebras,market_cap_usd,31663338329,2026-12-23,"SEC shares outstanding, 10-Q cover page (2026-11-05) × CBRS close",https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm,market_price,false
+cerebras,market_cap_usd,31908771727,2026-12-24,"SEC shares outstanding, 10-Q cover page (2026-11-05) × CBRS close",https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm,market_price,true
 cerebras,net_income_q_usd,-23867000,2025-03-31,SEC 10-Q (filed 2026-11-12),https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/0001628280-26-073494-index.htm,sec_edgar,false
 cerebras,net_income_q_usd,309512000,2025-06-30,SEC 10-Q (filed 2026-11-12),https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/0001628280-26-073494-index.htm,sec_edgar,false
 cerebras,net_income_q_usd,-22201000,2025-09-30,SEC 10-Q (filed 2026-11-12),https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/0001628280-26-073494-index.htm,sec_edgar,false
@@ -552,7 +562,8 @@ coreweave,market_cap_usd,31030090000,2026-12-18,SEC diluted weighted shares (202
 coreweave,market_cap_usd,30666740000,2026-12-21,SEC diluted weighted shares (2026-09-30) × CRWV close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628,market_price,false
 coreweave,market_cap_usd,29218930000,2026-12-22,SEC diluted weighted shares (2026-09-30) × CRWV close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628,market_price,false
 coreweave,market_cap_usd,29350295000,2026-12-22,SEC diluted weighted shares (2026-09-30) × CRWV close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628,market_price,false
-coreweave,market_cap_usd,31158660000,2026-12-23,SEC diluted weighted shares (2026-09-30) × CRWV close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628,market_price,true
+coreweave,market_cap_usd,31158660000,2026-12-23,SEC diluted weighted shares (2026-09-30) × CRWV close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628,market_price,false
+coreweave,market_cap_usd,31890950000,2026-12-24,SEC diluted weighted shares (2026-09-30) × CRWV close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628,market_price,true
 coreweave,net_income_q_usd,-50924000,2024-12-31,SEC 10-K (filed 2026-03-02),https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/0001769628-26-000104-index.htm,sec_edgar,false
 coreweave,net_income_q_usd,-315000000,2025-03-31,SEC 10-Q (filed 2026-11-12),https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/0001769628-26-000465-index.htm,sec_edgar,false
 coreweave,net_income_q_usd,-290000000,2025-06-30,SEC 10-Q (filed 2026-11-12),https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/0001769628-26-000465-index.htm,sec_edgar,false
@@ -677,7 +688,8 @@ google,market_cap_usd,3472932060000,2026-12-18,SEC common shares outstanding (20
 google,market_cap_usd,3567227040000,2026-12-21,SEC common shares outstanding (2026-09-30) × GOOGL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044,market_price,false
 google,market_cap_usd,3559973580000,2026-12-22,SEC common shares outstanding (2026-09-30) × GOOGL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044,market_price,false
 google,market_cap_usd,3564276480000,2026-12-22,SEC common shares outstanding (2026-09-30) × GOOGL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044,market_price,false
-google,market_cap_usd,3558129480000,2026-12-23,SEC common shares outstanding (2026-09-30) × GOOGL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044,market_price,true
+google,market_cap_usd,3558129480000,2026-12-23,SEC common shares outstanding (2026-09-30) × GOOGL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044,market_price,false
+google,market_cap_usd,3601035540000,2026-12-24,SEC common shares outstanding (2026-09-30) × GOOGL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044,market_price,true
 google,net_income_q_usd,26536000000,2024-12-31,SEC 10-K (filed 2026-02-05),https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/0001652044-26-000018-index.htm,sec_edgar,false
 google,net_income_q_usd,34540000000,2025-03-31,SEC 10-Q (filed 2026-04-30),https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/0001652044-26-000048-index.htm,sec_edgar,false
 google,net_income_q_usd,28196000000,2025-06-30,SEC 10-Q (filed 2026-07-23),https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/0001652044-26-000071-index.htm,sec_edgar,false
@@ -747,7 +759,8 @@ google-deepmind,parent_market_cap_usd,3472932060000,2026-12-18,SEC common shares
 google-deepmind,parent_market_cap_usd,3567227040000,2026-12-21,SEC common shares outstanding (2026-09-30) × GOOGL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044,market_price,false
 google-deepmind,parent_market_cap_usd,3559973580000,2026-12-22,SEC common shares outstanding (2026-09-30) × GOOGL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044,market_price,false
 google-deepmind,parent_market_cap_usd,3564276480000,2026-12-22,SEC common shares outstanding (2026-09-30) × GOOGL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044,market_price,false
-google-deepmind,parent_market_cap_usd,3558129480000,2026-12-23,SEC common shares outstanding (2026-09-30) × GOOGL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044,market_price,true
+google-deepmind,parent_market_cap_usd,3558129480000,2026-12-23,SEC common shares outstanding (2026-09-30) × GOOGL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044,market_price,false
+google-deepmind,parent_market_cap_usd,3601035540000,2026-12-24,SEC common shares outstanding (2026-09-30) × GOOGL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044,market_price,true
 groq,employees,400,2025-12-01,,,legacy_import,true
 groq,total_raised_usd,1300000000,2026-04-12,,,legacy_import,false
 groq,total_raised_usd,1000000000,2026-08-17,groq.com,https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud,research_bot,true
@@ -824,7 +837,8 @@ intel,market_cap_usd,312522000000,2026-12-18,SEC shares outstanding (2026-10-23)
 intel,market_cap_usd,314648000000,2026-12-21,SEC shares outstanding (2026-10-23) × INTC close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=50863,market_price,false
 intel,market_cap_usd,296869325000,2026-12-22,SEC shares outstanding (2026-10-23) × INTC close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=50863,market_price,false
 intel,market_cap_usd,302264050000,2026-12-22,SEC shares outstanding (2026-10-23) × INTC close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=50863,market_price,false
-intel,market_cap_usd,308270000000,2026-12-23,SEC shares outstanding (2026-10-23) × INTC close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=50863,market_price,true
+intel,market_cap_usd,308270000000,2026-12-23,SEC shares outstanding (2026-10-23) × INTC close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=50863,market_price,false
+intel,market_cap_usd,303327050000,2026-12-24,SEC shares outstanding (2026-10-23) × INTC close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=50863,market_price,true
 intel,net_income_q_usd,-126000000,2024-12-28,SEC 10-K (filed 2026-01-23),https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/0000050863-26-000011-index.htm,sec_edgar,false
 intel,net_income_q_usd,-821000000,2025-03-29,SEC 10-Q (filed 2026-04-24),https://www.sec.gov/Archives/edgar/data/50863/000005086326000079/0000050863-26-000079-index.htm,sec_edgar,false
 intel,net_income_q_usd,-2918000000,2025-06-28,SEC 10-Q (filed 2026-07-24),https://www.sec.gov/Archives/edgar/data/50863/000005086326000157/0000050863-26-000157-index.htm,sec_edgar,false
@@ -895,7 +909,8 @@ iren,market_cap_usd,5067629597,2026-12-18,SEC shares outstanding (2026-04-30) ×
 iren,market_cap_usd,4824612099,2026-12-21,SEC shares outstanding (2026-04-30) × IREN close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1878848,market_price,false
 iren,market_cap_usd,4410052837,2026-12-22,SEC shares outstanding (2026-04-30) × IREN close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1878848,market_price,false
 iren,market_cap_usd,4429708664,2026-12-22,SEC shares outstanding (2026-04-30) × IREN close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1878848,market_price,false
-iren,market_cap_usd,4520840226,2026-12-23,SEC shares outstanding (2026-04-30) × IREN close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1878848,market_price,true
+iren,market_cap_usd,4520840226,2026-12-23,SEC shares outstanding (2026-04-30) × IREN close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1878848,market_price,false
+iren,market_cap_usd,4910382981,2026-12-24,SEC shares outstanding (2026-04-30) × IREN close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1878848,market_price,true
 iren,net_income_q_usd,-21888000,2024-12-31,SEC 10-Q (filed 2026-05-08),https://www.sec.gov/Archives/edgar/data/1878848/000187884826000026/0001878848-26-000026-index.htm,sec_edgar,false
 iren,net_income_q_usd,-16144000,2025-03-31,SEC 10-Q (filed 2026-05-08),https://www.sec.gov/Archives/edgar/data/1878848/000187884826000026/0001878848-26-000026-index.htm,sec_edgar,false
 iren,net_income_q_usd,176676000,2025-06-30,SEC 10-K (filed 2026-08-27),https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/0001878848-26-000052-index.htm,sec_edgar,false
@@ -987,7 +1002,8 @@ marvell,market_cap_usd,153860640000,2026-12-18,SEC shares outstanding (2026-11-2
 marvell,market_cap_usd,153597180000,2026-12-21,SEC shares outstanding (2026-11-24) × MRVL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1835632,market_price,false
 marvell,market_cap_usd,140217803000,2026-12-22,SEC shares outstanding (2026-11-24) × MRVL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1835632,market_price,false
 marvell,market_cap_usd,141855646000,2026-12-22,SEC shares outstanding (2026-11-24) × MRVL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1835632,market_price,false
-marvell,market_cap_usd,144534156000,2026-12-23,SEC shares outstanding (2026-11-24) × MRVL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1835632,market_price,true
+marvell,market_cap_usd,144534156000,2026-12-23,SEC shares outstanding (2026-11-24) × MRVL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1835632,market_price,false
+marvell,market_cap_usd,141047702000,2026-12-24,SEC shares outstanding (2026-11-24) × MRVL close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1835632,market_price,true
 marvell,net_income_q_usd,200200000,2025-02-01,SEC 10-K (filed 2026-03-11),https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/0001835632-26-000011-index.htm,sec_edgar,false
 marvell,net_income_q_usd,177900000,2025-05-03,SEC 10-Q (filed 2026-12-01),https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/0001835632-26-000034-index.htm,sec_edgar,false
 marvell,net_income_q_usd,194800000,2025-08-02,SEC 10-Q (filed 2026-12-01),https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/0001835632-26-000034-index.htm,sec_edgar,false
@@ -1060,7 +1076,8 @@ meta,market_cap_usd,1833159580000,2026-12-18,SEC diluted weighted shares (2026-0
 meta,market_cap_usd,1858966770000,2026-12-21,SEC diluted weighted shares (2026-09-30) × META close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801,market_price,false
 meta,market_cap_usd,1883538920000,2026-12-22,SEC diluted weighted shares (2026-09-30) × META close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801,market_price,false
 meta,market_cap_usd,1888376160000,2026-12-22,SEC diluted weighted shares (2026-09-30) × META close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801,market_price,false
-meta,market_cap_usd,1878856060000,2026-12-23,SEC diluted weighted shares (2026-09-30) × META close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801,market_price,true
+meta,market_cap_usd,1878856060000,2026-12-23,SEC diluted weighted shares (2026-09-30) × META close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801,market_price,false
+meta,market_cap_usd,1896017970000,2026-12-24,SEC diluted weighted shares (2026-09-30) × META close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801,market_price,true
 meta,net_income_q_usd,20838000000,2024-12-31,SEC 10-K (filed 2026-01-29),https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/0001628280-26-003942-index.htm,sec_edgar,false
 meta,net_income_q_usd,16644000000,2025-03-31,SEC 10-Q (filed 2026-04-30),https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/0001628280-26-028526-index.htm,sec_edgar,false
 meta,net_income_q_usd,18337000000,2025-06-30,SEC 10-Q (filed 2026-07-30),https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/0001628280-26-050705-index.htm,sec_edgar,false
@@ -1129,7 +1146,8 @@ meta-ai,parent_market_cap_usd,1833159580000,2026-12-18,SEC diluted weighted shar
 meta-ai,parent_market_cap_usd,1858966770000,2026-12-21,SEC diluted weighted shares (2026-09-30) × META close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801,market_price,false
 meta-ai,parent_market_cap_usd,1883538920000,2026-12-22,SEC diluted weighted shares (2026-09-30) × META close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801,market_price,false
 meta-ai,parent_market_cap_usd,1888376160000,2026-12-22,SEC diluted weighted shares (2026-09-30) × META close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801,market_price,false
-meta-ai,parent_market_cap_usd,1878856060000,2026-12-23,SEC diluted weighted shares (2026-09-30) × META close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801,market_price,true
+meta-ai,parent_market_cap_usd,1878856060000,2026-12-23,SEC diluted weighted shares (2026-09-30) × META close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801,market_price,false
+meta-ai,parent_market_cap_usd,1896017970000,2026-12-24,SEC diluted weighted shares (2026-09-30) × META close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801,market_price,true
 micron,arr_usd,30000000000,2025-12-01,,,legacy_import,false
 micron,capex_usd,14000000000,2025-12-31,,,legacy_import,false
 micron,capex_usd,38533000000,2026-12-03,SEC 10-Q XBRL · PaymentsToAcquirePropertyPlantAndEquipment · 4 quarters 2025-11-28 to 2026-12-03,https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/0000723125-26-000044-index.htm,sec_edgar,true
@@ -1181,7 +1199,8 @@ micron,market_cap_usd,911726333634,2026-12-18,SEC shares outstanding (2026-12-10
 micron,market_cap_usd,904524060800,2026-12-21,SEC shares outstanding (2026-12-10) × MU close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=723125,market_price,false
 micron,market_cap_usd,874392103025,2026-12-22,SEC shares outstanding (2026-12-10) × MU close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=723125,market_price,false
 micron,market_cap_usd,875030923143,2026-12-22,SEC shares outstanding (2026-12-10) × MU close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=723125,market_price,false
-micron,market_cap_usd,871768983248,2026-12-23,SEC shares outstanding (2026-12-10) × MU close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=723125,market_price,true
+micron,market_cap_usd,871768983248,2026-12-23,SEC shares outstanding (2026-12-10) × MU close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=723125,market_price,false
+micron,market_cap_usd,859512682224,2026-12-24,SEC shares outstanding (2026-12-10) × MU close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=723125,market_price,true
 micron,net_income_q_usd,1583000000,2025-02-27,SEC 10-Q (filed 2026-03-19),https://www.sec.gov/Archives/edgar/data/723125/000072312526000006/0000723125-26-000006-index.htm,sec_edgar,false
 micron,net_income_q_usd,1885000000,2025-05-29,SEC 10-Q (filed 2026-06-25),https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/0000723125-26-000015-index.htm,sec_edgar,false
 micron,net_income_q_usd,3201000000,2025-08-28,SEC 10-K (filed 2026-10-09),https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm,sec_edgar,false
@@ -1254,7 +1273,8 @@ microsoft,market_cap_usd,3357753866687,2026-12-18,SEC shares outstanding (2026-1
 microsoft,market_cap_usd,3406841012676,2026-12-21,SEC shares outstanding (2026-10-22) × MSFT close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019,market_price,false
 microsoft,market_cap_usd,3407954941858,2026-12-22,SEC shares outstanding (2026-10-22) × MSFT close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019,market_price,false
 microsoft,market_cap_usd,3415863839056,2026-12-22,SEC shares outstanding (2026-10-22) × MSFT close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019,market_price,false
-microsoft,market_cap_usd,3417608994776,2026-12-23,SEC shares outstanding (2026-10-22) × MSFT close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019,market_price,true
+microsoft,market_cap_usd,3417608994776,2026-12-23,SEC shares outstanding (2026-10-22) × MSFT close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019,market_price,false
+microsoft,market_cap_usd,3465285163800,2026-12-24,SEC shares outstanding (2026-10-22) × MSFT close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019,market_price,true
 microsoft,net_income_q_usd,24108000000,2024-12-31,SEC 10-Q (filed 2026-01-28),https://www.sec.gov/Archives/edgar/data/789019/000119312526027207/0001193125-26-027207-index.htm,sec_edgar,false
 microsoft,net_income_q_usd,25824000000,2025-03-31,SEC 10-Q (filed 2026-04-29),https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/0001193125-26-191507-index.htm,sec_edgar,false
 microsoft,net_income_q_usd,27233000000,2025-06-30,SEC 10-K (filed 2026-07-29),https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.htm,sec_edgar,false
@@ -1286,7 +1306,8 @@ minimax,employees,428,2025-12-31,,,legacy_import,false
 minimax,employees,568,2026-06-30,MiniMax HKEX interim results announcement 2026,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600680.pdf,manual,true
 minimax,market_cap_usd,10196209800,2026-12-22,"HKEX monthly return issued shares (2026-11-30) × 0100.HK close, HKD at the day's rate",https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301068.pdf,market_price,false
 minimax,market_cap_usd,10937706447,2026-12-23,"HKEX monthly return issued shares (2026-11-30) × 0100.HK close, HKD at the day's rate",https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301068.pdf,market_price,false
-minimax,market_cap_usd,11640342409,2026-12-24,"HKEX monthly return issued shares (2026-11-30) × 0100.HK close, HKD at the day's rate",https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301068.pdf,market_price,true
+minimax,market_cap_usd,11638857236,2026-12-24,"HKEX monthly return issued shares (2026-11-30) × 0100.HK close, HKD at the day's rate",https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301068.pdf,market_price,true
+minimax,market_cap_usd,11640342409,2026-12-24,"HKEX monthly return issued shares (2026-11-30) × 0100.HK close, HKD at the day's rate",https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301068.pdf,market_price,false
 minimax,revenue_fy_usd,79000000,2025-12-31,minimax.io,https://www.minimax.io/news/MiniMax-global-announces-full-year-2025-financial-results,manual,false
 minimax,revenue_fy_usd,79038000,2025-12-31,MiniMax HKEX annual results announcement 2025,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0302/2026030202837.pdf,manual,true
 minimax,revenue_ttm_usd,165182000,2026-06-30,MiniMax HKEX interim results announcement 2026,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600680.pdf,manual,true
@@ -1298,7 +1319,7 @@ mistral-ai,employees,862,2026-02-28,,,legacy_import,true
 mistral-ai,total_raised_usd,3050000000,2026-04-12,,,legacy_import,false
 mistral-ai,total_raised_usd,4000000000,2026-07-04,"TechCrunch, citing Crunchbase",https://techcrunch.com/2026/07/04/what-is-mistral-ai-everything-to-know-about-the-openai-competitor/,manual,true
 mistral-ai,valuation_usd,14000000000,2026-01-01,,,legacy_import,false
-mistral-ai,valuation_usd,24000000000,2026-09-07,finance.yahoo.com,https://finance.yahoo.com/technology/ai/articles/mistral-ai-exceeds-24-billion-053400987.html,research_bot,true
+mistral-ai,valuation_usd,24000000000,2026-09-08,"Reuters, via The Star",https://www.thestar.com.my/tech/tech-news/2026/09/08/french-ai-company-mistral-hits-24-billion-valuation-in-funding-round,research_bot,true
 modal,arr_usd,300000000,2026-05-21,modal.com,https://modal.com/blog/modal-series-c,research_bot,false
 modal,arr_usd,1000000000,2026-10-14,modal.com,https://modal.com/blog/1-billion-annualized-run-rate-series-d,research_bot,true
 modal,employees,80,2025-12-01,,,legacy_import,false
@@ -1327,7 +1348,8 @@ nebius,market_cap_usd,26862811811,2026-12-18,"SEC common shares outstanding (202
 nebius,market_cap_usd,25142296408,2026-12-21,"SEC common shares outstanding (2025-12-31, 1 per Class A share) × NBIS close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1513845,market_price,false
 nebius,market_cap_usd,23538168812,2026-12-22,"SEC common shares outstanding (2025-12-31, 1 per Class A share) × NBIS close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1513845,market_price,false
 nebius,market_cap_usd,23705160013,2026-12-22,"SEC common shares outstanding (2025-12-31, 1 per Class A share) × NBIS close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1513845,market_price,false
-nebius,market_cap_usd,24115047506,2026-12-23,"SEC common shares outstanding (2025-12-31, 1 per Class A share) × NBIS close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1513845,market_price,true
+nebius,market_cap_usd,24115047506,2026-12-23,"SEC common shares outstanding (2025-12-31, 1 per Class A share) × NBIS close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1513845,market_price,false
+nebius,market_cap_usd,24079625130,2026-12-24,"SEC common shares outstanding (2025-12-31, 1 per Class A share) × NBIS close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1513845,market_price,true
 nebius,net_income_q_usd,-133200000,2024-12-31,Nebius Group Q4 2025 financial results,https://assets.nebius.com/assets/04f48f4e-48e9-468e-a428-ef16565c3fb5/Financial%20results_Q4%202025_11022026.pdf,manual,false
 nebius,net_income_q_usd,-113500000,2025-03-31,Nebius Group Q1 2026 financial results,https://assets.nebius.com/assets/0de223a2-f519-408d-8c7e-04f2fef342a9/Financial%20results_Q1%202026.pdf,manual,false
 nebius,net_income_q_usd,584400000,2025-06-30,Nebius Group Q2 2025 financial results,https://assets.nebius.com/assets/a1ea2731-32b4-4b8d-82b4-0557fddadd1a/Nebius%20-%20Financial%20results%20-%20Q2%202025.pdf,manual,false
@@ -1398,7 +1420,8 @@ nvidia,market_cap_usd,3389280000000,2026-12-18,SEC shares outstanding (2026-12-0
 nvidia,market_cap_usd,3394560000000,2026-12-21,SEC shares outstanding (2026-12-07) × NVDA close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810,market_price,false
 nvidia,market_cap_usd,3238320000000,2026-12-22,SEC shares outstanding (2026-12-07) × NVDA close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810,market_price,false
 nvidia,market_cap_usd,3265680000000,2026-12-22,SEC shares outstanding (2026-12-07) × NVDA close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810,market_price,false
-nvidia,market_cap_usd,3379440000000,2026-12-23,SEC shares outstanding (2026-12-07) × NVDA close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810,market_price,true
+nvidia,market_cap_usd,3379440000000,2026-12-23,SEC shares outstanding (2026-12-07) × NVDA close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810,market_price,false
+nvidia,market_cap_usd,3403920000000,2026-12-24,SEC shares outstanding (2026-12-07) × NVDA close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810,market_price,true
 nvidia,net_income_q_usd,22091000000,2025-01-26,SEC 10-K (filed 2026-02-25),https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.htm,sec_edgar,false
 nvidia,net_income_q_usd,18775000000,2025-04-27,SEC 10-Q (filed 2026-05-20),https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/0001045810-26-000052-index.htm,sec_edgar,false
 nvidia,net_income_q_usd,26422000000,2025-07-27,SEC 10-Q (filed 2026-08-26),https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm,sec_edgar,false
@@ -1493,7 +1516,8 @@ qualcomm,market_cap_usd,180669500000,2026-12-18,SEC shares outstanding (2026-11-
 qualcomm,market_cap_usd,176710500000,2026-12-21,SEC shares outstanding (2026-11-02) × QCOM close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=804328,market_price,false
 qualcomm,market_cap_usd,171125100000,2026-12-22,SEC shares outstanding (2026-11-02) × QCOM close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=804328,market_price,false
 qualcomm,market_cap_usd,173115300000,2026-12-22,SEC shares outstanding (2026-11-02) × QCOM close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=804328,market_price,false
-qualcomm,market_cap_usd,175683300000,2026-12-23,SEC shares outstanding (2026-11-02) × QCOM close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=804328,market_price,true
+qualcomm,market_cap_usd,175683300000,2026-12-23,SEC shares outstanding (2026-11-02) × QCOM close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=804328,market_price,false
+qualcomm,market_cap_usd,176400200000,2026-12-24,SEC shares outstanding (2026-11-02) × QCOM close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=804328,market_price,true
 qualcomm,net_income_q_usd,3180000000,2024-12-29,SEC 10-Q (filed 2026-02-04),https://www.sec.gov/Archives/edgar/data/804328/000080432826000017/0000804328-26-000017-index.htm,sec_edgar,false
 qualcomm,net_income_q_usd,2812000000,2025-03-30,SEC 10-Q (filed 2026-04-29),https://www.sec.gov/Archives/edgar/data/804328/000080432826000061/0000804328-26-000061-index.htm,sec_edgar,false
 qualcomm,net_income_q_usd,2666000000,2025-06-29,SEC 10-Q (filed 2026-07-29),https://www.sec.gov/Archives/edgar/data/804328/000080432826000086/0000804328-26-000086-index.htm,sec_edgar,false
@@ -1527,7 +1551,8 @@ replicate,parent_market_cap_usd,133861538580,2026-12-18,SEC diluted weighted sha
 replicate,parent_market_cap_usd,142136148000,2026-12-21,SEC diluted weighted shares (2026-09-30) × NET close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1477333,market_price,false
 replicate,parent_market_cap_usd,138377396850,2026-12-22,SEC diluted weighted shares (2026-09-30) × NET close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1477333,market_price,false
 replicate,parent_market_cap_usd,138775592340,2026-12-22,SEC diluted weighted shares (2026-09-30) × NET close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1477333,market_price,false
-replicate,parent_market_cap_usd,141196906620,2026-12-23,SEC diluted weighted shares (2026-09-30) × NET close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1477333,market_price,true
+replicate,parent_market_cap_usd,141196906620,2026-12-23,SEC diluted weighted shares (2026-09-30) × NET close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1477333,market_price,false
+replicate,parent_market_cap_usd,141750451920,2026-12-24,SEC diluted weighted shares (2026-09-30) × NET close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1477333,market_price,true
 replicate,total_raised_usd,57900000,2026-04-12,,,legacy_import,true
 replicate,valuation_usd,350000000,2023-07-01,,,legacy_import,false
 replicate,valuation_usd,57400000,2025-12-01,sec.gov,https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm,manual,true
@@ -1559,7 +1584,8 @@ samsung-electronics,employees,267000,2025-12-01,,,legacy_import,false
 samsung-electronics,employees,259149,2025-12-31,news.samsung.com,https://news.samsung.com/uk/fast-facts,manual,true
 samsung-electronics,market_cap_usd,875633589306,2026-12-22,"Samsung IR common and preferred shares (2026-09-30) × 005930.KS and 005935.KS close, KRW at the day's rate",https://www.samsung.com/global/ir/stock-information/listing-Info,market_price,false
 samsung-electronics,market_cap_usd,881766373956,2026-12-23,"Samsung IR common and preferred shares (2026-09-30) × 005930.KS and 005935.KS close, KRW at the day's rate",https://www.samsung.com/global/ir/stock-information/listing-Info,market_price,false
-samsung-electronics,market_cap_usd,898234616253,2026-12-24,"Samsung IR common and preferred shares (2026-09-30) × 005930.KS and 005935.KS close, KRW at the day's rate",https://www.samsung.com/global/ir/stock-information/listing-Info,market_price,true
+samsung-electronics,market_cap_usd,896804701879,2026-12-24,"Samsung IR common and preferred shares (2026-09-30) × 005930.KS and 005935.KS close, KRW at the day's rate",https://www.samsung.com/global/ir/stock-information/listing-Info,market_price,true
+samsung-electronics,market_cap_usd,898234616253,2026-12-24,"Samsung IR common and preferred shares (2026-09-30) × 005930.KS and 005935.KS close, KRW at the day's rate",https://www.samsung.com/global/ir/stock-information/listing-Info,market_price,false
 samsung-electronics,net_income_q_usd,5446103683,2024-12-31,Samsung Electronics 4Q 2024 earnings presentation,https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2024_4Q_conference_eng.pdf,manual,false
 samsung-electronics,net_income_q_usd,5532262000,2025-03-31,Samsung Electronics interim consolidated financial statements 1Q25,https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_con_quarter01_all.pdf,manual,false
 samsung-electronics,net_income_q_usd,3456712000,2025-06-30,Samsung Electronics interim consolidated financial statements 2Q25,https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_con_quarter02_all.pdf,manual,false
@@ -1595,7 +1621,8 @@ sk-hynix,capex_usd,29487894758,2026-09-30,SK hynix 3Q26 earnings presentation,ht
 sk-hynix,employees,35000,2025-12-01,,,legacy_import,true
 sk-hynix,market_cap_usd,646056787554,2026-12-22,"SEC 6-K issued shares (2026-09-30) × 000660.KS close, KRW at the day's rate",https://www.sec.gov/Archives/edgar/data/2120882/000119312526461909/d166755d6k.htm,market_price,false
 sk-hynix,market_cap_usd,641825555095,2026-12-23,"SEC 6-K issued shares (2026-09-30) × 000660.KS close, KRW at the day's rate",https://www.sec.gov/Archives/edgar/data/2120882/000119312526461909/d166755d6k.htm,market_price,false
-sk-hynix,market_cap_usd,643629677310,2026-12-24,"SEC 6-K issued shares (2026-09-30) × 000660.KS close, KRW at the day's rate",https://www.sec.gov/Archives/edgar/data/2120882/000119312526461909/d166755d6k.htm,market_price,true
+sk-hynix,market_cap_usd,643134211232,2026-12-24,"SEC 6-K issued shares (2026-09-30) × 000660.KS close, KRW at the day's rate",https://www.sec.gov/Archives/edgar/data/2120882/000119312526461909/d166755d6k.htm,market_price,true
+sk-hynix,market_cap_usd,643629677310,2026-12-24,"SEC 6-K issued shares (2026-09-30) × 000660.KS close, KRW at the day's rate",https://www.sec.gov/Archives/edgar/data/2120882/000119312526461909/d166755d6k.htm,market_price,false
 sk-hynix,net_income_q_usd,5737398571,2024-12-31,SK hynix 4Q24 results press release,https://news.skhynix.com/en/sk-hynix-announces-4q24-financial-results/,manual,false
 sk-hynix,net_income_q_usd,5590721702,2025-03-31,SK hynix reviewed interim consolidated financial statements 1Q25,https://mis-prod-koce-homepage-cdn-01-blob-ep.azureedge.net/web/attach/7974702728726733.pdf,manual,false
 sk-hynix,net_income_q_usd,5004358668,2025-06-30,SK hynix reviewed interim consolidated financial statements 2Q25,https://mis-prod-koce-homepage-cdn-01-blob-ep.azureedge.net/web/attach/43066904007297727.pdf,manual,false
@@ -1630,7 +1657,8 @@ spacex,market_cap_usd,2091483811186,2026-12-18,"SEC shares outstanding, 10-Q cov
 spacex,market_cap_usd,2061198039115,2026-12-21,"SEC shares outstanding, 10-Q cover page (2026-10-15) × SPCX close",https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,market_price,false
 spacex,market_cap_usd,2026837947931,2026-12-22,"SEC shares outstanding, 10-Q cover page (2026-10-15) × SPCX close",https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,market_price,false
 spacex,market_cap_usd,2041912928648,2026-12-22,"SEC shares outstanding, 10-Q cover page (2026-10-15) × SPCX close",https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,market_price,false
-spacex,market_cap_usd,2103842579161,2026-12-23,"SEC shares outstanding, 10-Q cover page (2026-10-15) × SPCX close",https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,market_price,true
+spacex,market_cap_usd,2103842579161,2026-12-23,"SEC shares outstanding, 10-Q cover page (2026-10-15) × SPCX close",https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,market_price,false
+spacex,market_cap_usd,2107102034451,2026-12-24,"SEC shares outstanding, 10-Q cover page (2026-10-15) × SPCX close",https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,market_price,true
 spacex,net_income_q_usd,-528000000,2025-03-31,SEC 424B4 (filed 2026-06-12),https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm,sec_edgar,false
 spacex,net_income_q_usd,-1008000000,2025-06-30,SEC 10-Q (filed 2026-08-04),https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/0001628280-26-052535-index.htm,sec_edgar,false
 spacex,net_income_q_usd,-1054000000,2025-09-30,SEC 10-Q (filed 2026-10-22),https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/0001628280-26-066880-index.htm,sec_edgar,false
@@ -1687,7 +1715,8 @@ tsmc,market_cap_usd,1841520431285,2026-12-18,"SEC shares outstanding (2025-12-31
 tsmc,market_cap_usd,1856976215900,2026-12-21,"SEC shares outstanding (2025-12-31, 5 per ADS) × TSM close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179,market_price,false
 tsmc,market_cap_usd,1784728202584,2026-12-22,"SEC shares outstanding (2025-12-31, 5 per ADS) × TSM close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179,market_price,false
 tsmc,market_cap_usd,1800183987199,2026-12-22,"SEC shares outstanding (2025-12-31, 5 per ADS) × TSM close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179,market_price,false
-tsmc,market_cap_usd,1814498740734,2026-12-23,"SEC shares outstanding (2025-12-31, 5 per ADS) × TSM close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179,market_price,true
+tsmc,market_cap_usd,1814498740734,2026-12-23,"SEC shares outstanding (2025-12-31, 5 per ADS) × TSM close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179,market_price,false
+tsmc,market_cap_usd,1805474222201,2026-12-24,"SEC shares outstanding (2025-12-31, 5 per ADS) × TSM close",https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179,market_price,true
 tsmc,net_income_q_usd,11600128727,2024-12-31,TSMC 4Q24 management report,https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2025-01/2d8b2bb6fc3b5887d24ae0635f639c1cdca834f3/4Q24ManagementReport.pdf,manual,false
 tsmc,net_income_q_usd,11005812004,2025-03-31,TSMC 1Q25 management report,https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2025-04/8e7d27fd8fb010c689d221dc3b8450095bbfc7e2/1Q25ManagementReport.pdf,manual,false
 tsmc,net_income_q_usd,12927050991,2025-06-30,TSMC 2Q25 management report,https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2025-07/1fec9df3de99e6e9f190e1eda7179449381ce6d8/2Q25ManagementReport.pdf,manual,false
@@ -1719,7 +1748,8 @@ weights-biases,parent_market_cap_usd,31030090000,2026-12-18,SEC diluted weighted
 weights-biases,parent_market_cap_usd,30666740000,2026-12-21,SEC diluted weighted shares (2026-09-30) × CRWV close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628,market_price,false
 weights-biases,parent_market_cap_usd,29218930000,2026-12-22,SEC diluted weighted shares (2026-09-30) × CRWV close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628,market_price,false
 weights-biases,parent_market_cap_usd,29350295000,2026-12-22,SEC diluted weighted shares (2026-09-30) × CRWV close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628,market_price,false
-weights-biases,parent_market_cap_usd,31158660000,2026-12-23,SEC diluted weighted shares (2026-09-30) × CRWV close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628,market_price,true
+weights-biases,parent_market_cap_usd,31158660000,2026-12-23,SEC diluted weighted shares (2026-09-30) × CRWV close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628,market_price,false
+weights-biases,parent_market_cap_usd,31890950000,2026-12-24,SEC diluted weighted shares (2026-09-30) × CRWV close,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628,market_price,true
 weights-biases,total_raised_usd,250000000,2026-04-12,,,legacy_import,true
 weights-biases,valuation_usd,1700000000,2025-03-01,,,legacy_import,false
 weights-biases,valuation_usd,1000000000,2025-05-05,sec.gov,https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm,manual,true
@@ -1729,7 +1759,8 @@ xai,parent_market_cap_usd,2091483811186,2026-12-18,"SEC shares outstanding, 10-Q
 xai,parent_market_cap_usd,2061198039115,2026-12-21,"SEC shares outstanding, 10-Q cover page (2026-10-15) × SPCX close",https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,market_price,false
 xai,parent_market_cap_usd,2026837947931,2026-12-22,"SEC shares outstanding, 10-Q cover page (2026-10-15) × SPCX close",https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,market_price,false
 xai,parent_market_cap_usd,2041912928648,2026-12-22,"SEC shares outstanding, 10-Q cover page (2026-10-15) × SPCX close",https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,market_price,false
-xai,parent_market_cap_usd,2103842579161,2026-12-23,"SEC shares outstanding, 10-Q cover page (2026-10-15) × SPCX close",https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,market_price,true
+xai,parent_market_cap_usd,2103842579161,2026-12-23,"SEC shares outstanding, 10-Q cover page (2026-10-15) × SPCX close",https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,market_price,false
+xai,parent_market_cap_usd,2107102034451,2026-12-24,"SEC shares outstanding, 10-Q cover page (2026-10-15) × SPCX close",https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm,market_price,true
 xai,total_raised_usd,32000000000,2026-04-12,,,legacy_import,true
 xai,valuation_usd,250000000000,2026-02-01,,,legacy_import,false
 xiaomi-mimo,capex_usd,2526295791,2025-12-31,Xiaomi HKEX annual results announcement 2025,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0324/2026032400608.pdf,manual,false
@@ -1738,7 +1769,8 @@ xiaomi-mimo,employees,33000,2025-12-01,,,legacy_import,false
 xiaomi-mimo,employees,52509,2026-09-30,"Xiaomi HKEX results announcement, 3Q26",https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400538.pdf,manual,true
 xiaomi-mimo,market_cap_usd,80376120664,2026-12-22,"HKEX monthly return issued shares (2026-11-30) × 1810.HK close, HKD at the day's rate",https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401850.pdf,market_price,false
 xiaomi-mimo,market_cap_usd,81321440706,2026-12-23,"HKEX monthly return issued shares (2026-11-30) × 1810.HK close, HKD at the day's rate",https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401850.pdf,market_price,false
-xiaomi-mimo,market_cap_usd,83036738791,2026-12-24,"HKEX monthly return issued shares (2026-11-30) × 1810.HK close, HKD at the day's rate",https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401850.pdf,market_price,true
+xiaomi-mimo,market_cap_usd,83026144262,2026-12-24,"HKEX monthly return issued shares (2026-11-30) × 1810.HK close, HKD at the day's rate",https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401850.pdf,market_price,true
+xiaomi-mimo,market_cap_usd,83036738791,2026-12-24,"HKEX monthly return issued shares (2026-11-30) × 1810.HK close, HKD at the day's rate",https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401850.pdf,market_price,false
 xiaomi-mimo,net_income_q_usd,1251172652,2024-12-31,"Xiaomi HKEX results announcement, 4Q24",https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0318/2025031801045.pdf,manual,false
 xiaomi-mimo,net_income_q_usd,1502721835,2025-03-31,"Xiaomi HKEX results announcement, 1Q25",https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0527/2025052700616.pdf,manual,false
 xiaomi-mimo,net_income_q_usd,1646092543,2025-06-30,"Xiaomi HKEX results announcement, 2Q25",https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0819/2025081900868.pdf,manual,false
@@ -1766,7 +1798,8 @@ zhipu-ai,employees,500,2026-01-01,,,legacy_import,false
 zhipu-ai,employees,981,2026-06-30,Z.ai (Zhipu) HKEX interim results announcement 2026,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083101539.pdf,manual,true
 zhipu-ai,market_cap_usd,30275463966,2026-12-22,"HKEX monthly return issued shares (2026-11-30) × 2513.HK close, HKD at the day's rate",https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401151.pdf,market_price,false
 zhipu-ai,market_cap_usd,27896304840,2026-12-23,"HKEX monthly return issued shares (2026-11-30) × 2513.HK close, HKD at the day's rate",https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401151.pdf,market_price,false
-zhipu-ai,market_cap_usd,29304935801,2026-12-24,"HKEX monthly return issued shares (2026-11-30) × 2513.HK close, HKD at the day's rate",https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401151.pdf,market_price,true
+zhipu-ai,market_cap_usd,29301196829,2026-12-24,"HKEX monthly return issued shares (2026-11-30) × 2513.HK close, HKD at the day's rate",https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401151.pdf,market_price,true
+zhipu-ai,market_cap_usd,29304935801,2026-12-24,"HKEX monthly return issued shares (2026-11-30) × 2513.HK close, HKD at the day's rate",https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401151.pdf,market_price,false
 zhipu-ai,revenue_fy_usd,100781073,2025-12-31,Z.ai (Zhipu) HKEX annual results announcement 2025,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033101549.pdf,manual,true
 zhipu-ai,revenue_ttm_usd,213386299,2026-06-30,Z.ai (Zhipu) HKEX interim results announcement 2026,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083101539.pdf,manual,true
 zhipu-ai,total_raised_usd,1000000000,2026-04-12,,,legacy_import,true
