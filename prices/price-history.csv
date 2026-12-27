@@ -17823,3 +17823,22 @@ date,model,input_usd_per_m,output_usd_per_m,cache_read_usd_per_m,seller
 2026-12-25,deepseek-v4-1-flash-1214-batch,0.027,0.159,0.001,Morph
 2026-12-25,ergo-1-0-batch,0.485,1.466,0.015,Morph
 2026-12-25,kimi-k3-2-flash,0.3,1.2,0.006,Moonshot AI
+2026-12-26,qwen3-coder-next-tee,0.11,0.8,0.0495,Chutes
+2026-12-26,qwen3-30b-a3b-instruct-2507-tee,0.1,0.32,0.05,Chutes
+2026-12-27,deepseek-v4-1-flash-1214-batch,0.026,0.151,0.001,Morph
+2026-12-27,deepseek-v4-1-flash-1017-tee,0.3,1.2,0.006,Near AI
+2026-12-27,mistral-nemo-tee,0.03,0.03,0.015,Chutes
+2026-12-27,qwen3-6-plus,0.325,1.95,0.0325,Alibaba
+2026-12-27,gpt-oss-120b-tee,0.09,0.36,0.0315,Chutes
+2026-12-27,qwen3-6-flash,0.1875,1.125,0.01875,Alibaba
+2026-12-27,qwen3-vl-30b-a3b-instruct-tee,0.17,0.65,0.085,Chutes
+2026-12-27,qwen3-5-plus-20260420,0.3,1.8,0.03,Alibaba
+2026-12-27,deepseek-v3-2-tee,0.26,0.42,0.13,Chutes
+2026-12-27,hy4-1-flash-tee,0.15,0.6,0.015,Chutes
+2026-12-27,muse-glimmer-1-5-tee,0.3,1.2,0.039,Chutes
+2026-12-27,deepseek-v4-1-flash-1214-batch,0.021,0.123,0.001,Morph
+2026-12-27,gpt-oss-120b-tee,0.12,0.5,0.042,Chutes
+2026-12-27,deepseek-v3-2-tee,1.42,4.7,0.2982,Chutes
+2026-12-27,hy4-1-flash-tee,0.6,2.4,0.06,Chutes
+2026-12-27,ergo-1-0-tee,1.6,5.05,0.0544,Chutes
+2026-12-27,glm-5-1-tee,1.95,6.2,0.312,Chutes
