@@ -1,0 +1,75 @@
+slug,name,vendor,kind,memory_gb,memory_type,bandwidth_gbs,released,source_url
+arc-a750,Intel Arc A750,Intel,gpu,8,GDDR6,512,2022-10-14,https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc/desktop/a-series.html
+arc-a770-16gb,Intel Arc A770 16 GB,Intel,gpu,16,GDDR6,560,2022-10-14,https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc/desktop/a-series.html
+arc-b570,Intel Arc B570,Intel,gpu,10,GDDR6,380,2025-01-16,https://en.wikipedia.org/wiki/Intel_Arc
+arc-b580,Intel Arc B580,Intel,gpu,12,GDDR6,456,2024-12-13,https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html
+arc-pro-b50,Intel Arc Pro B50,Intel,workstation,16,GDDR6,224,2025-09-03,https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2026-03/intel-arc-pro-b-series-graphics-quick-reference-guide-v1-0.pdf
+arc-pro-b60,Intel Arc Pro B60,Intel,workstation,24,GDDR6,456,,https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2026-03/intel-arc-pro-b-series-graphics-quick-reference-guide-v1-0.pdf
+arc-pro-b65,Intel Arc Pro B65,Intel,workstation,32,GDDR6,608,,https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2026-03/intel-arc-pro-b-series-graphics-quick-reference-guide-v1-0.pdf
+arc-pro-b70,Intel Arc Pro B70,Intel,workstation,32,GDDR6,608,,https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2026-03/intel-arc-pro-b-series-graphics-quick-reference-guide-v1-0.pdf
+dgx-spark,NVIDIA DGX Spark,NVIDIA,system,128,LPDDR5X,273,2025-10-15,https://www.nvidia.com/en-us/products/workstations/dgx-spark/
+mac-128gb,Mac with 128 GB of memory,Apple,mac,128,Unified memory,800,,https://support.apple.com/en-us/128107
+mac-16gb,Mac with 16 GB of memory,Apple,mac,16,Unified memory,200,,https://support.apple.com/en-us/128108
+mac-18gb,Mac with 18 GB of memory,Apple,mac,18,Unified memory,150,,https://support.apple.com/en-us/117736
+mac-192gb,Mac with 192 GB of memory,Apple,mac,192,Unified memory,800,,https://support.apple.com/en-us/111835
+mac-24gb,Mac with 24 GB of memory,Apple,mac,24,Unified memory,307,,https://support.apple.com/en-us/128108
+mac-256gb,Mac with 256 GB of memory,Apple,mac,256,Unified memory,1200,,https://support.apple.com/en-us/128107
+mac-32gb,Mac with 32 GB of memory,Apple,mac,32,Unified memory,400,,https://support.apple.com/en-us/128108
+mac-36gb,Mac with 36 GB of memory,Apple,mac,36,Unified memory,460,,https://support.apple.com/en-us/128107
+mac-48gb,Mac with 48 GB of memory,Apple,mac,48,Unified memory,614,,https://support.apple.com/en-us/128107
+mac-512gb,Mac with 512 GB of memory,Apple,mac,512,Unified memory,1200,,https://support.apple.com/en-us/128107
+mac-64gb,Mac with 64 GB of memory,Apple,mac,64,Unified memory,800,,https://support.apple.com/en-us/128107
+mac-8gb,Mac with 8 GB of memory,Apple,mac,8,Unified memory,100,,https://support.apple.com/en-us/117735
+mac-96gb,Mac with 96 GB of memory,Apple,mac,96,Unified memory,1200,,https://support.apple.com/en-us/128107
+rtx-3060-12gb,NVIDIA GeForce RTX 3060 12 GB,NVIDIA,gpu,12,GDDR6,336,2021-02-25,https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units
+rtx-3060-ti,NVIDIA GeForce RTX 3060 Ti,NVIDIA,gpu,8,GDDR6,448,2020-12-02,https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units
+rtx-3070,NVIDIA GeForce RTX 3070,NVIDIA,gpu,8,GDDR6,448,2020-10-29,https://images.nvidia.com/aem-dam/Solutions/geforce/blackwell/nvidia-rtx-blackwell-gpu-architecture.pdf
+rtx-3070-ti,NVIDIA GeForce RTX 3070 Ti,NVIDIA,gpu,8,GDDR6X,608,2021-06-10,https://images.nvidia.com/aem-dam/Solutions/geforce/blackwell/nvidia-rtx-blackwell-gpu-architecture.pdf
+rtx-3080-10gb,NVIDIA GeForce RTX 3080 10 GB,NVIDIA,gpu,10,GDDR6X,760,2020-09-17,https://images.nvidia.com/aem-dam/Solutions/geforce/blackwell/nvidia-rtx-blackwell-gpu-architecture.pdf
+rtx-3080-12gb,NVIDIA GeForce RTX 3080 12 GB,NVIDIA,gpu,12,GDDR6X,912.4,2022-01-11,https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units
+rtx-3080-ti,NVIDIA GeForce RTX 3080 Ti,NVIDIA,gpu,12,GDDR6X,912,2021-06-03,https://images.nvidia.com/aem-dam/Solutions/geforce/ada/nvidia-ada-gpu-architecture.pdf
+rtx-3090,NVIDIA GeForce RTX 3090,NVIDIA,gpu,24,GDDR6X,936,2020-09-24,https://images.nvidia.com/aem-dam/Solutions/geforce/blackwell/nvidia-rtx-blackwell-gpu-architecture.pdf
+rtx-3090-ti,NVIDIA GeForce RTX 3090 Ti,NVIDIA,gpu,24,GDDR6X,1008,2022-03-29,https://images.nvidia.com/aem-dam/Solutions/geforce/ada/nvidia-ada-gpu-architecture.pdf
+rtx-4060,NVIDIA GeForce RTX 4060,NVIDIA,gpu,8,GDDR6,272,2023-06-29,https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units
+rtx-4060-ti-16gb,NVIDIA GeForce RTX 4060 Ti 16 GB,NVIDIA,gpu,16,GDDR6,288,2023-07-18,https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units
+rtx-4060-ti-8gb,NVIDIA GeForce RTX 4060 Ti 8 GB,NVIDIA,gpu,8,GDDR6,288,2023-05-24,https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units
+rtx-4070,NVIDIA GeForce RTX 4070,NVIDIA,gpu,12,GDDR6X,504,2023-04-13,https://images.nvidia.com/aem-dam/Solutions/geforce/blackwell/nvidia-rtx-blackwell-gpu-architecture.pdf
+rtx-4070-super,NVIDIA GeForce RTX 4070 SUPER,NVIDIA,gpu,12,GDDR6X,504.2,2024-01-17,https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units
+rtx-4070-ti,NVIDIA GeForce RTX 4070 Ti,NVIDIA,gpu,12,GDDR6X,504,2023-01-05,https://images.nvidia.com/aem-dam/Solutions/geforce/blackwell/nvidia-rtx-blackwell-gpu-architecture.pdf
+rtx-4070-ti-super,NVIDIA GeForce RTX 4070 Ti SUPER,NVIDIA,gpu,16,GDDR6X,672.3,2024-01-24,https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units
+rtx-4080,NVIDIA GeForce RTX 4080,NVIDIA,gpu,16,GDDR6X,716.8,2022-11-16,https://images.nvidia.com/aem-dam/Solutions/geforce/blackwell/nvidia-rtx-blackwell-gpu-architecture.pdf
+rtx-4080-super,NVIDIA GeForce RTX 4080 SUPER,NVIDIA,gpu,16,GDDR6X,736.3,2024-01-31,https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units
+rtx-4090,NVIDIA GeForce RTX 4090,NVIDIA,gpu,24,GDDR6X,1008,2022-10-12,https://images.nvidia.com/aem-dam/Solutions/geforce/blackwell/nvidia-rtx-blackwell-gpu-architecture.pdf
+rtx-5050,NVIDIA GeForce RTX 5050,NVIDIA,gpu,8,GDDR6,320,2025-07-01,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/
+rtx-5060,NVIDIA GeForce RTX 5060,NVIDIA,gpu,8,GDDR7,448,2025-05-19,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/
+rtx-5060-ti-16gb,NVIDIA GeForce RTX 5060 Ti 16 GB,NVIDIA,gpu,16,GDDR7,448,2025-04-16,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/
+rtx-5060-ti-8gb,NVIDIA GeForce RTX 5060 Ti 8 GB,NVIDIA,gpu,8,GDDR7,448,2025-04-16,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/
+rtx-5070,NVIDIA GeForce RTX 5070,NVIDIA,gpu,12,GDDR7,672,2025-03,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/
+rtx-5070-ti,NVIDIA GeForce RTX 5070 Ti,NVIDIA,gpu,16,GDDR7,896,2025-02-20,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/
+rtx-5080,NVIDIA GeForce RTX 5080,NVIDIA,gpu,16,GDDR7,960,2025-01-30,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/
+rtx-5090,NVIDIA GeForce RTX 5090,NVIDIA,gpu,32,GDDR7,1792,2025-01-30,https://www.nvidia.com/en-us/geforce/graphics-cards/compare/
+rtx-6000-ada,NVIDIA RTX 6000 Ada Generation,NVIDIA,workstation,48,GDDR6,960,2022-12-03,https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/quadro-product-literature/NVIDIA-RTX-Blackwell-PRO-GPU-Architecture-v1.0.pdf
+rtx-a6000,NVIDIA RTX A6000,NVIDIA,workstation,48,GDDR6,768,2020-10-05,https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/quadro-product-literature/NVIDIA-RTX-Blackwell-PRO-GPU-Architecture-v1.0.pdf
+rtx-pro-4000-blackwell,NVIDIA RTX PRO 4000 Blackwell,NVIDIA,workstation,24,GDDR7,672,,https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-4000/
+rtx-pro-4500-blackwell,NVIDIA RTX PRO 4500 Blackwell,NVIDIA,workstation,32,GDDR7,896,,https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-4500/
+rtx-pro-5000-blackwell,NVIDIA RTX PRO 5000 Blackwell 48 GB,NVIDIA,workstation,48,GDDR7,1344,,https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-5000/
+rtx-pro-5000-blackwell-72gb,NVIDIA RTX PRO 5000 Blackwell 72 GB,NVIDIA,workstation,72,GDDR7,1344,,https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-5000/
+rtx-pro-6000-blackwell,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,NVIDIA,workstation,96,GDDR7,1792,,https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/quadro-product-literature/NVIDIA-RTX-Blackwell-PRO-GPU-Architecture-v1.0.pdf
+rx-6800,AMD Radeon RX 6800,AMD,gpu,16,GDDR6,512,2020-11-18,https://www.amd.com/en/products/specifications/graphics.html
+rx-6800-xt,AMD Radeon RX 6800 XT,AMD,gpu,16,GDDR6,512,2020-11-18,https://www.amd.com/en/products/specifications/graphics.html
+rx-6900-xt,AMD Radeon RX 6900 XT,AMD,gpu,16,GDDR6,512,2020-12-08,https://www.amd.com/en/products/specifications/graphics.html
+rx-7600,AMD Radeon RX 7600,AMD,gpu,8,GDDR6,288,2023-05-25,https://www.amd.com/en/products/specifications/graphics.html
+rx-7600-xt,AMD Radeon RX 7600 XT,AMD,gpu,16,GDDR6,288,2024-01-24,https://www.amd.com/en/products/specifications/graphics.html
+rx-7700-xt,AMD Radeon RX 7700 XT,AMD,gpu,12,GDDR6,432,2023-09-06,https://www.amd.com/en/products/specifications/graphics.html
+rx-7800-xt,AMD Radeon RX 7800 XT,AMD,gpu,16,GDDR6,624,2023-09-06,https://www.amd.com/en/products/specifications/graphics.html
+rx-7900-gre,AMD Radeon RX 7900 GRE,AMD,gpu,16,GDDR6,576,2023-07-27,https://www.amd.com/en/products/specifications/graphics.html
+rx-7900-xt,AMD Radeon RX 7900 XT,AMD,gpu,20,GDDR6,800,2022-12-13,https://www.amd.com/en/products/specifications/graphics.html
+rx-7900-xtx,AMD Radeon RX 7900 XTX,AMD,gpu,24,GDDR6,960,2022-12-13,https://www.amd.com/en/products/specifications/graphics.html
+rx-9050,AMD Radeon RX 9050,AMD,gpu,8,GDDR6,288,2026-07-28,https://www.amd.com/en/products/specifications/graphics.html
+rx-9060-xt-16gb,AMD Radeon RX 9060 XT 16 GB,AMD,gpu,16,GDDR6,320,2025-06-05,https://www.amd.com/en/products/specifications/graphics.html
+rx-9060-xt-8gb,AMD Radeon RX 9060 XT 8 GB,AMD,gpu,8,GDDR6,320,2025-06-05,https://www.amd.com/en/products/specifications/graphics.html
+rx-9070,AMD Radeon RX 9070,AMD,gpu,16,GDDR6,640,2025-03-06,https://www.amd.com/en/products/specifications/graphics.html
+rx-9070-gre,AMD Radeon RX 9070 GRE,AMD,gpu,12,GDDR6,432,2025-05,https://www.amd.com/en/products/specifications/graphics.html
+rx-9070-xt,AMD Radeon RX 9070 XT,AMD,gpu,16,GDDR6,640,2025-03-06,https://www.amd.com/en/products/specifications/graphics.html
+ryzen-ai-max-plus-395,AMD Ryzen AI Max+ 395 (128 GB system),AMD,system,128,LPDDR5X,256,,https://developer.amd.com/playbooks/user-guide/
+ryzen-ai-max-plus-pro-495,AMD Ryzen AI Max+ PRO 495 (192 GB system),AMD,system,192,LPDDR5X,273,,https://developer.amd.com/playbooks/user-guide/
