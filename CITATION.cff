@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below, with the day you downloaded them."
+title: "BenchGecko open data · AI model prices and market data"
+type: dataset
+authors:
+  - name: "BenchGecko"
+doi: 10.5281/zenodo.25733100
+url: "https://benchgecko.ai/researchers"
+repository-code: "https://github.com/BenchGecko/datasets"
+license: CC-BY-4.0
+keywords:
+  - large language models
+  - LLM pricing
+  - API prices
+  - AI companies
+  - GPU rental
+  - LLM evaluation
+  - open data

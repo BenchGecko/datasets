@@ -1,6 +1,8 @@
 # BenchGecko open datasets
 
-Daily snapshots of the data [BenchGecko](https://benchgecko.ai) collects about the AI economy: the price of every AI model from one named seller, every offer by provider, price changes, company figures with their sources, attention per day, GPU rental prices, models to run at home, and BenchGecko's own tests of AI models (Gecko Tests) with every question and reply.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25733100.svg)](https://doi.org/10.5281/zenodo.25733100)
+
+Daily snapshots of the data [BenchGecko](https://benchgecko.ai) collects about the AI economy: the price of every AI model from one named seller, every offer by provider, price changes, company figures with their sources, attention per day, GPU rental prices, models to run at home, and BenchGecko's own tests of AI models (Gecko Tests) with their questions and replies.
 
 Files are refreshed every day by an automated job. Every day's version is in the git history, so the history of each file is a time series.
 
@@ -37,13 +39,17 @@ Notes:
   author = {{BenchGecko}},
   title = {BenchGecko open data · AI model prices and market data},
   year = {2026},
-  url = {https://github.com/BenchGecko/datasets}
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.25733100},
+  url = {https://doi.org/10.5281/zenodo.25733100}
 }
 ```
 
+The DOI always leads to the newest version. Write the day you downloaded the files in your paper.
+
 ## Copies
 
-The same files: [Hugging Face](https://huggingface.co/datasets/BenchGeckoAI/ai-model-benchmarks-2026) (every week) · [Figshare](https://doi.org/10.6084/m9.figshare.32065770) (a DOI, every month) · [data.gouv.fr](https://www.data.gouv.fr/datasets/69e6286209142e0f91f6b135/) (links to the live files). Live pages and an open API: https://benchgecko.ai/developers
+The same files: [Zenodo](https://doi.org/10.5281/zenodo.25733100) (a DOI, every month) · [Hugging Face](https://huggingface.co/datasets/BenchGeckoAI/ai-model-benchmarks-2026) (every week) · [Figshare](https://doi.org/10.6084/m9.figshare.32065770) (every month) · [data.gouv.fr](https://www.data.gouv.fr/datasets/69e6286209142e0f91f6b135/) (links to the live files). Live pages and an open API: https://benchgecko.ai/developers
 
 ## Questions or corrections
 
