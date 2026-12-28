@@ -43,7 +43,7 @@ Notes:
 
 ## Copies
 
-The same files, refreshed every week: [Hugging Face](https://huggingface.co/datasets/BenchGeckoAI/ai-model-benchmarks-2026) · [Kaggle](https://www.kaggle.com/datasets/dropthe/ai-model-benchmarks-and-pricing-2026) · [Figshare](https://doi.org/10.6084/m9.figshare.32065770) · [data.gouv.fr](https://www.data.gouv.fr/datasets/69e6286209142e0f91f6b135/). Live pages and an open API: https://benchgecko.ai/developers
+The same files: [Hugging Face](https://huggingface.co/datasets/BenchGeckoAI/ai-model-benchmarks-2026) (every week) · [Figshare](https://doi.org/10.6084/m9.figshare.32065770) (a DOI, every month) · [data.gouv.fr](https://www.data.gouv.fr/datasets/69e6286209142e0f91f6b135/) (links to the live files). Live pages and an open API: https://benchgecko.ai/developers
 
 ## Questions or corrections
 
