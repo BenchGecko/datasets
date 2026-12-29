@@ -26,3 +26,13 @@ get /api/v1/export/world-map gecko-tests/world-map.csv
 for t in who-are-you tokenizer-tax knowledge-horizon censorship-index admits-it-doesnt-know model-drift same-model-different-host; do
   get "/api/lab/$t" "gecko-tests/$t.json"
 done
+# The citation file GitHub reads for "Cite this repository", written by the site from its newest Zenodo version
+# (benchgecko src/lib/open-data.ts citationCff). A failed read, or a file that is not one, keeps the last copy and
+# never stops the files.
+if curl -fsS --retry 3 --retry-delay 10 -A "BenchGecko-datasets-sync" "$BASE/researchers/CITATION.cff" -o CITATION.cff.new \
+  && grep -q '^cff-version: 1.2.0$' CITATION.cff.new && grep -q '^preferred-citation:$' CITATION.cff.new \
+  && ! grep -qiE "$HELD" CITATION.cff.new; then
+  mv CITATION.cff.new CITATION.cff
+else
+  rm -f CITATION.cff.new; echo "CITATION.cff not refreshed, the last copy stays" >&2
+fi
