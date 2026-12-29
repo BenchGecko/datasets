@@ -41,11 +41,11 @@ Notes:
   year = {2026},
   publisher = {Zenodo},
   doi = {10.5281/zenodo.25733100},
-  url = {https://doi.org/10.5281/zenodo.25733100}
+  url = {https://benchgecko.ai/researchers}
 }
 ```
 
-The DOI always leads to the newest version. Write the day you downloaded the files in your paper.
+The DOI always leads to the newest version; the page https://benchgecko.ai/researchers lists every file and how to cite it. Write the day you downloaded the files in your paper.
 
 ## Copies
 
