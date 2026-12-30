@@ -20414,3 +20414,7 @@ date,model,input_usd_per_m,output_usd_per_m,cache_read_usd_per_m,seller
 2026-12-29,hy4-flash,0.078,0.287,0.0041,Featherless
 2026-12-29,deepseek-v4-1-flash-1214-batch,0.038,0.135,0.002,Morph
 2026-12-29,dolphin-mistral-24b-venice-edition,0.1,0.45,,Venice
+2026-12-30,deepseek-v4-1-flash-1214-batch,0.06,0.135,0.003,Morph
+2026-12-30,deepseek-v4-pro,0.9,1.7,0.08,SiliconFlow
+2026-12-30,inkling-2-small,0.3,1,0.03,PrimeIntellect
+2026-12-30,ergo-1-0-batch,0.467,1.366,0.015,Morph
