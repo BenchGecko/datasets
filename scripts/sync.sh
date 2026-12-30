@@ -23,6 +23,13 @@ get /api/v1/export/gpu-rental-daily gpu/gpu-rental-daily.csv
 get /api/v1/export/local-models local/local-models.csv
 get /api/v1/export/local-devices local/local-devices.csv
 get /api/v1/export/world-map gecko-tests/world-map.csv
+get /api/v1/export/models models/models.csv
+get /api/v1/export/gecko-test-runs gecko-tests/gecko-test-runs.csv
+get /api/v1/export/gecko-test-grades gecko-tests/gecko-test-grades.csv
+get /api/v1/export/mcp-servers mcp/mcp-servers.csv
+get /api/v1/export/github-stars-daily mcp/github-stars-daily.csv
+get /api/v1/export/indices-daily indices/indices-daily.csv
+get /api/v1/export/taiwan-monthly-revenue companies/taiwan-monthly-revenue.csv
 for t in who-are-you tokenizer-tax knowledge-horizon censorship-index admits-it-doesnt-know model-drift same-model-different-host; do
   get "/api/lab/$t" "gecko-tests/$t.json"
 done

@@ -19,6 +19,13 @@ Files are refreshed every day by an automated job. Every day's version is in the
 | `local/local-models.csv` | Open models people run on their own computer: the real file size of each compression level, downloads and context length | Hugging Face public API |
 | `local/local-devices.csv` | Graphics cards and Macs that run AI models at home: memory, memory type and bandwidth | Makers' specification pages |
 | `gecko-tests/world-map.csv` | World Map test: each model says whether points on a grid of the Earth are land or water, scored against Natural Earth | BenchGecko test runs |
+| `models/models.csv` | Every AI model BenchGecko tracks: maker, type, status, release date and how it is known, context and output length, open weights and license, parameters, the price of its one named seller, and retirement dates announced by the maker | BenchGecko catalog (OpenRouter, Hugging Face, makers' pages) |
+| `gecko-tests/gecko-test-runs.csv` | One row per run of a Gecko Test: test and version, model, the host it was pinned to, questions, replies the grader could read, score and cost | BenchGecko test runs |
+| `gecko-tests/gecko-test-grades.csv` | One row per question of each run: correct or not, the grade and the tokens of the reply | BenchGecko test runs |
+| `mcp/mcp-servers.csv` | MCP servers listed in the official MCP Registry: name, description, version, website, repository, transport, package and install line | Official MCP Registry |
+| `mcp/github-stars-daily.csv` | GitHub stars by day of the repositories of MCP servers and AI agents | GitHub public API |
+| `indices/indices-daily.csv` | BenchGecko's indexes by day, with the version of their method and the parts each value is built from | Computed by BenchGecko |
+| `companies/taiwan-monthly-revenue.csv` | Monthly revenue of Taiwan memory and chip companies (Nanya, Winbond, Macronix, Phison, ADATA, TSMC, ASE), in thousands of New Taiwan dollars | Taiwan Stock Exchange and Taipei Exchange open data |
 | `gecko-tests/<test>.json` | Seven Gecko Tests (who-are-you, tokenizer-tax, knowledge-horizon, censorship-index, admits-it-doesnt-know, model-drift, same-model-different-host): questions, answer keys, the latest run of each model with its score, and every reply | BenchGecko test runs |
 
 What each test measures: https://benchgecko.ai/gecko-tests
