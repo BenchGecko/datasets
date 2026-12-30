@@ -1,18 +1,49 @@
+# How to cite BenchGecko's open data: https://benchgecko.ai/researchers/CITATION.cff
 cff-version: 1.2.0
-message: "If you use these data, please cite them as below, with the day you downloaded them."
-title: "BenchGecko open data · AI model prices and market data"
+message: "If you use these data, please cite them as below, with the day you downloaded the files: they keep growing."
 type: dataset
+title: "BenchGecko open data · AI model prices and market data"
+abstract: "Prices, test results and company figures, each row with its date and its source. Free under CC BY 4.0, also for commercial work, with one DOI to cite."
 authors:
   - name: "BenchGecko"
-doi: 10.5281/zenodo.25733100
+    website: "https://benchgecko.ai"
+version: "2026-12-29"
+date-released: 2026-12-29
+doi: "10.5281/zenodo.25733100"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25733100"
+    description: "Every version: the DOI to cite, it always leads to the newest one"
+  - type: doi
+    value: "10.5281/zenodo.25733990"
+    description: "The newest version, 2026-12-29"
+  - type: url
+    value: "https://benchgecko.ai/researchers"
+    description: "Every file with its columns, a chart and how to cite it"
 url: "https://benchgecko.ai/researchers"
 repository-code: "https://github.com/BenchGecko/datasets"
 license: CC-BY-4.0
 keywords:
-  - large language models
-  - LLM pricing
-  - API prices
-  - AI companies
-  - GPU rental
-  - LLM evaluation
-  - open data
+  - "AI"
+  - "large language models"
+  - "LLM pricing"
+  - "API prices"
+  - "GPU rental"
+  - "AI companies"
+  - "LLM evaluation"
+  - "open data"
+preferred-citation:
+  type: data
+  title: "BenchGecko open data · AI model prices and market data"
+  authors:
+    - name: "BenchGecko"
+      website: "https://benchgecko.ai"
+  publisher:
+    name: "Zenodo"
+  year: 2026
+  version: "2026-12-29"
+  date-released: 2026-12-29
+  doi: "10.5281/zenodo.25733100"
+  url: "https://benchgecko.ai/researchers"
+  license: CC-BY-4.0
+  notes: "Write the day you downloaded the files: they keep growing."

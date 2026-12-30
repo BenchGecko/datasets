@@ -1,0 +1,22 @@
+month,ticker,company,revenue_twd_k,market,source_url
+2025-11-01,2330,TSMC,343613802,twse,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2025-11-01,2337,Macronix,2444318,twse,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2025-11-01,2344,Winbond,8629567,twse,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2025-11-01,2408,Nanya Technology,10168737,twse,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2025-11-01,3260,ADATA,5597912,tpex,https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O
+2025-11-01,3711,ASE Technology,58819584,twse,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2025-11-01,8299,Phison,7021586,tpex,https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O
+2026-10-01,2330,TSMC,586890319,twse,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-10-01,2337,Macronix,8413362,twse,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-10-01,2344,Winbond,29360613,twse,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-10-01,2408,Nanya Technology,46476051,twse,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-10-01,3260,ADATA,17063103,tpex,https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O
+2026-10-01,3711,ASE Technology,88615136,twse,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-10-01,8299,Phison,31530384,tpex,https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O
+2026-11-01,2330,TSMC,561906541,twse,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-11-01,2337,Macronix,7980369,twse,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-11-01,2344,Winbond,30520196,twse,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-11-01,2408,Nanya Technology,47328491,twse,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-11-01,3260,ADATA,15687538,tpex,https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O
+2026-11-01,3711,ASE Technology,95029729,twse,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-11-01,8299,Phison,30215566,tpex,https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O
