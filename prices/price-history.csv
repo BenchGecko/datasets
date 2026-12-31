@@ -20418,3 +20418,8 @@ date,model,input_usd_per_m,output_usd_per_m,cache_read_usd_per_m,seller
 2026-12-30,deepseek-v4-pro,0.9,1.7,0.08,SiliconFlow
 2026-12-30,inkling-2-small,0.3,1,0.03,PrimeIntellect
 2026-12-30,ergo-1-0-batch,0.467,1.366,0.015,Morph
+2026-12-31,deepseek-v4-1-flash-1214-batch,0.08,0.04,0.005,Morph
+2026-12-31,qwen3-8-27b-batch,0.12,1.5,0.03,DeepInfra
+2026-12-31,gpt-oss-120b-batch,0.0296,0.136,0.0148,DeepInfra
+2026-12-31,gpt-oss-20b-batch,0.024,0.112,0.012,DeepInfra
+2026-12-31,ergo-1-0-batch,0.5,1.498,0.015,Morph
