@@ -20423,3 +20423,13 @@ date,model,input_usd_per_m,output_usd_per_m,cache_read_usd_per_m,seller
 2026-12-31,gpt-oss-120b-batch,0.0296,0.136,0.0148,DeepInfra
 2026-12-31,gpt-oss-20b-batch,0.024,0.112,0.012,DeepInfra
 2026-12-31,ergo-1-0-batch,0.5,1.498,0.015,Morph
+2026-12-31,glm-5-4-tee,1.4,4.4,0.25998,Chutes
+2027-01-01,deepseek-v4-1-flash-1214-batch,0.058,0.073,0.004,Morph
+2027-01-01,gemini-3-7-flash,1.5,7.5,0.15,Google AI Studio
+2027-01-01,gemini-3-7-flash-batch,0.75,3.75,0.075,Google
+2027-01-01,ergo-1-0-batch,0.409,1.226,0.015,Morph
+2027-01-01,gemini-3-6-flash,1.5,7.5,0.15,Google AI Studio
+2027-01-01,gemini-3-6-flash-batch,0.75,3.75,0.075,Google
+2027-01-01,gemini-3-8-flash-batch,0.75,3.75,0.075,Google
+2027-01-01,gemini-3-8-flash,1.5,7.5,0.15,Google AI Studio
+2027-01-01,hy4,0.834,2.501,0.042,Tencent
